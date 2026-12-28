@@ -1,0 +1,3640 @@
+[
+ {
+  "slug": "aaron-chia",
+  "name": "Aaron Chia",
+  "page": "Aaron Chia",
+  "country": "Malaysia",
+  "birthDate": "1997-02-24",
+  "birthPlace": "Batu Berendam, Malacca, Malaysia",
+  "heightCm": 168,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2023-01-24"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Aaron Chia PMO2025.jpg",
+  "links": [
+   "Aaron Chia"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aaron_Chia_PMO2025.jpg/500px-Aaron_Chia_PMO2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Hiroki.loh.st",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aaron_Chia_PMO2025.jpg"
+  }
+ },
+ {
+  "slug": "aaron-tai",
+  "name": "Aaron Tai",
+  "page": "Aaron Tai",
+  "country": "Malaysia",
+  "birthDate": "2006-10-27",
+  "birthPlace": "Malacca, Malaysia",
+  "heightCm": 163,
+  "handedness": "L",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 33,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Aaron Tai"
+  ],
+  "image": null
+ },
+ {
+  "slug": "akane-yamaguchi",
+  "name": "Akane Yamaguchi",
+  "page": "Akane Yamaguchi",
+  "country": "Japan",
+  "birthDate": "1997-06-06",
+  "birthPlace": "Katsuyama, Fukui, Japan",
+  "heightCm": 156,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 605,
+  "losses": 187,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2018-04-19"
+   }
+  ],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Akane Yamaguchi 2023.jpg",
+  "links": [
+   "Akane Yamaguchi"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Akane_Yamaguchi_2023.jpg/500px-Akane_Yamaguchi_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Akane_Yamaguchi_2023.jpg"
+  }
+ },
+ {
+  "slug": "alex-lanier",
+  "name": "Alex Lanier",
+  "page": "Alex Lanier",
+  "country": "France",
+  "birthDate": "2005-01-26",
+  "birthPlace": "Caen, France",
+  "heightCm": null,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 212,
+  "losses": 69,
+  "highest": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2026-10-27"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Alex Lanier Singapore 2026.jpg",
+  "links": [
+   "Alex Lanier"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Alex_Lanier_Singapore_2026.jpg/500px-Alex_Lanier_Singapore_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 579,
+   "author": "Tooteroo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alex_Lanier_Singapore_2026.jpg"
+  }
+ },
+ {
+  "slug": "alexandra-boje",
+  "name": "Alexandra Bøje",
+  "page": "Alexandra Bøje",
+  "country": "Denmark",
+  "birthDate": "1999-12-06",
+  "birthPlace": "Horsens, Denmark",
+  "heightCm": 173,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 29,
+    "discipline": "WD",
+    "date": "2021-03-23"
+   },
+   {
+    "rank": 2,
+    "discipline": "XD",
+    "date": "2026-09-08"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": "XD",
+    "date": "2026-10-27"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Alexandra Bøje (DEN) 2024.jpg",
+  "links": [
+   "Alexandra Bøje"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alexandra_B%C3%B8je_%28DEN%29_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 622,
+   "author": "SPOTV Media Pte Ltd",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alexandra_B%C3%B8je_(DEN)_2024.jpg"
+  }
+ },
+ {
+  "slug": "alwi-farhan",
+  "name": "Alwi Farhan",
+  "page": "Alwi Farhan",
+  "country": "Indonesia",
+  "birthDate": "2005-05-12",
+  "birthPlace": "Surakarta, Central Java, Indonesia",
+  "heightCm": 174,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "current": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Alwi Farhan.jpg",
+  "links": [
+   "Alwi Farhan"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Alwi_Farhan.jpg/500px-Alwi_Farhan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 333,
+   "author": "Tony2803.tw",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg"
+  }
+ },
+ {
+  "slug": "an-se-young",
+  "name": "An Se-young",
+  "page": "An Se-young",
+  "country": "South Korea",
+  "birthDate": "2002-02-05",
+  "birthPlace": "Gwangju, South Korea",
+  "heightCm": 170,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 432,
+  "losses": 75,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2023-08-01"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-12-08"
+   }
+  ],
+  "retired": false,
+  "imageFile": "An Se-young.jpg",
+  "links": [
+   "An Se-young"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/An_Se-young.jpg/500px-An_Se-young.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 917,
+   "author": "Nardisoero",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:An_Se-young.jpg"
+  }
+ },
+ {
+  "slug": "anders-antonsen",
+  "name": "Anders Antonsen",
+  "page": "Anders Antonsen",
+  "country": "Denmark",
+  "birthDate": "1997-04-27",
+  "birthPlace": "Aarhus, Denmark",
+  "heightCm": 185,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 354,
+  "losses": 122,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Anders Antonsen (cr.ploybuster).jpg",
+  "links": [
+   "Anders Antonsen"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Anders_Antonsen_%28cr.ploybuster%29.jpg/500px-Anders_Antonsen_%28cr.ploybuster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 586,
+   "author": "Pp2704",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anders_Antonsen_(cr.ploybuster).jpg"
+  }
+ },
+ {
+  "slug": "arisa-igarashi",
+  "name": "Arisa Igarashi",
+  "page": "Arisa Igarashi",
+  "country": "Japan",
+  "birthDate": "1996-08-01",
+  "birthPlace": "Iwamizawa, Hokkaido, Japan",
+  "heightCm": 160,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 12,
+    "discipline": "WD",
+    "date": "2026-06-02"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Arisa Igarashi"
+  ],
+  "image": null
+ },
+ {
+  "slug": "ayako-sakuramoto",
+  "name": "Ayako Sakuramoto",
+  "page": "Ayako Sakuramoto",
+  "country": "Japan",
+  "birthDate": "1995-08-19",
+  "birthPlace": "Fukuoka Prefecture, Japan",
+  "heightCm": 166,
+  "handedness": "L",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 15,
+    "discipline": null,
+    "date": "2026-11-17"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Ayako Sakuramoto"
+  ],
+  "image": null
+ },
+ {
+  "slug": "baek-ha-na",
+  "name": "Baek Ha-na",
+  "page": "Baek Ha-na",
+  "country": "South Korea",
+  "birthDate": "2000-09-22",
+  "birthPlace": "Gimcheon, South Korea",
+  "heightCm": 164,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "WD",
+    "date": "2024-10-29"
+   },
+   {
+    "rank": 10,
+    "discipline": "WD",
+    "date": "2020-03-17"
+   },
+   {
+    "rank": 15,
+    "discipline": "WD",
+    "date": "2022-11-29"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Baek Ha-na"
+  ],
+  "image": null
+ },
+ {
+  "slug": "chen-boyang",
+  "name": "Chen Boyang",
+  "page": "Chen Boyang",
+  "country": "China",
+  "birthDate": "2000-05-06",
+  "birthPlace": "Jiangxi, China",
+  "heightCm": 191,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2025-12-16"
+   }
+  ],
+  "current": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Chen Boyang"
+  ],
+  "image": null
+ },
+ {
+  "slug": "chen-fanghui",
+  "name": "Chen Fanghui",
+  "page": "Chen Fanghui",
+  "country": "China",
+  "birthDate": "2000-04-18",
+  "birthPlace": "Zhuzhou, Hunan, China",
+  "heightCm": null,
+  "handedness": "R",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Chen Fanghui - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Chen Fanghui"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chen_Fanghui_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 741,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chen_Fanghui_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "chen-long",
+  "name": "Chen Long",
+  "page": "Chen Long",
+  "country": "China",
+  "birthDate": "1989-01-18",
+  "birthPlace": "Shashi, Jingzhou, China",
+  "heightCm": 187,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 446,
+  "losses": 115,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2014-12-25"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Chen Long (CHN).jpg",
+  "links": [
+   "Chen Long"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chen_Long_%28CHN%29.jpg/500px-Chen_Long_%28CHN%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 527,
+   "author": "Idontknowwhatisit",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chen_Long_(CHN).jpg"
+  }
+ },
+ {
+  "slug": "chen-tang-jie",
+  "name": "Chen Tang Jie",
+  "page": "Chen Tang Jie",
+  "country": "Malaysia",
+  "birthDate": "1998-01-05",
+  "birthPlace": "Ipoh, Perak, Malaysia",
+  "heightCm": 180,
+  "handedness": "R",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 30,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Chen Tang Jie at 2023 Taipei Open.jpg",
+  "links": [
+   "Chen Tang Jie"
+  ],
+  "image": null
+ },
+ {
+  "slug": "chen-yufei",
+  "name": "Chen Yufei",
+  "page": "Chen Yufei",
+  "country": "China",
+  "birthDate": "1998-03-01",
+  "birthPlace": "Hangzhou, Zhejiang, China",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 400,
+  "losses": 115,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2019-12-17"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Chen Yufei (CHN) 2022.jpg",
+  "links": [
+   "Chen Yufei"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chen_Yufei_%28CHN%29_2022.jpg/500px-Chen_Yufei_%28CHN%29_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 547,
+   "author": "Nardisoero",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chen_Yufei_(CHN)_2022.jpg"
+  }
+ },
+ {
+  "slug": "chirag-shetty",
+  "name": "Chirag Shetty",
+  "page": "Chirag Shetty",
+  "country": "India",
+  "birthDate": "1997-07-04",
+  "birthPlace": "Mumbai, Maharashtra, India",
+  "heightCm": 187,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2023-10-10"
+   }
+  ],
+  "current": [
+   {
+    "rank": 6,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Chirag_Shetty_at_the_felicitation_event_after_the_Commonwealth_Games_in_August_2022.jpg",
+  "links": [
+   "Chirag Shetty"
+  ],
+  "image": null
+ },
+ {
+  "slug": "chou-tien-chen",
+  "name": "Chou Tien-chen",
+  "page": "Chou Tien-chen",
+  "country": "Taiwan",
+  "birthDate": "1990-01-08",
+  "birthPlace": "Taipei, Taiwan",
+  "heightCm": 180,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 543,
+  "losses": 303,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2019-08-06"
+   }
+  ],
+  "current": [
+   {
+    "rank": 6,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Chou Tien-Chen in 2022 Taipei Open (cropped).jpg",
+  "links": [
+   "Chou Tien-chen"
+  ],
+  "image": null
+ },
+ {
+  "slug": "christo-popov",
+  "name": "Christo Popov",
+  "page": "Christo Popov",
+  "country": "France",
+  "birthDate": "2002-03-08",
+  "birthPlace": "Sofia, Bulgaria",
+  "heightCm": 179,
+  "handedness": "L",
+  "event": "Men's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "MS",
+    "date": "2026-10-25"
+   },
+   {
+    "rank": 16,
+    "discipline": "MD",
+    "date": "2025-07-29"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Christo Popov - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Christo Popov"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Christo_Popov_-_Indonesia_Open_2026_%28cropped%29.jpg/500px-Christo_Popov_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 693,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Christo_Popov_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "dechapol-puavaranukroh",
+  "name": "Dechapol Puavaranukroh",
+  "page": "Dechapol Puavaranukroh",
+  "country": "Thailand",
+  "birthDate": "1997-05-20",
+  "birthPlace": "Chonburi, Thailand",
+  "heightCm": 169,
+  "handedness": "R",
+  "event": "Men's and mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 12,
+    "discipline": "MD",
+    "date": "2025-07-08"
+   },
+   {
+    "rank": 1,
+    "discipline": "XD",
+    "date": "2021-12-07"
+   }
+  ],
+  "current": [
+   {
+    "rank": 6,
+    "discipline": "XD",
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Dechapol Puavaranukroh.jpg",
+  "links": [
+   "Dechapol Puavaranukroh"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dechapol_Puavaranukroh.jpg/500px-Dechapol_Puavaranukroh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 584,
+   "author": "Nardisoero",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dechapol_Puavaranukroh.jpg"
+  }
+ },
+ {
+  "slug": "delphine-delrue",
+  "name": "Delphine Delrue",
+  "page": "Delphine Delrue",
+  "country": "France",
+  "birthDate": "1998-11-06",
+  "birthPlace": "Sarcelles, France",
+  "heightCm": 170,
+  "handedness": null,
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2026-10-27"
+   },
+   {
+    "rank": 27,
+    "discipline": "WD",
+    "date": "2019-03-05"
+   }
+  ],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2026-11-03"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Delphine Delrue (FRA) 2024.jpg",
+  "links": [
+   "Delphine Delrue"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Delphine_Delrue_%28FRA%29_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 544,
+   "author": "Kuberzog",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Delphine_Delrue_(FRA)_2024.jpg"
+  }
+ },
+ {
+  "slug": "do-tuan-duc",
+  "name": "Đỗ Tuấn Đức",
+  "page": "Đỗ Tuấn Đức",
+  "country": "Vietnam",
+  "birthDate": "1996-02-06",
+  "birthPlace": null,
+  "heightCm": null,
+  "handedness": null,
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 70,
+    "discipline": "MD",
+    "date": "2017-09-28"
+   },
+   {
+    "rank": 33,
+    "discipline": "XD",
+    "date": "2018-09-27"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Đỗ Tuấn Đức"
+  ],
+  "image": null
+ },
+ {
+  "slug": "fajar-alfian",
+  "name": "Fajar Alfian",
+  "page": "Fajar Alfian",
+  "country": "Indonesia",
+  "birthDate": "1995-03-07",
+  "birthPlace": "Bandung, West Java, Indonesia",
+  "heightCm": 176,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Fajar Alfian"
+  ],
+  "image": null
+ },
+ {
+  "slug": "feng-yanzhe",
+  "name": "Feng Yanzhe",
+  "page": "Feng Yanzhe",
+  "country": "China",
+  "birthDate": "2001-02-13",
+  "birthPlace": "Tianjin, China",
+  "heightCm": 195,
+  "handedness": "R",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2024-11-26"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Feng Yanzhe"
+  ],
+  "image": null
+ },
+ {
+  "slug": "goh-sze-fei",
+  "name": "Goh Sze Fei",
+  "page": "Goh Sze Fei",
+  "country": "Malaysia",
+  "birthDate": "1997-08-18",
+  "birthPlace": "Malacca, Malaysia",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2025-05-27"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "吳世飛2023高雄羽球大師賽男雙冠軍.jpg",
+  "links": [
+   "Goh Sze Fei"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E5%90%B3%E4%B8%96%E9%A3%9B2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD%E7%94%B7%E9%9B%99%E5%86%A0%E8%BB%8D.jpg/500px-%E5%90%B3%E4%B8%96%E9%A3%9B2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD%E7%94%B7%E9%9B%99%E5%86%A0%E8%BB%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 333,
+   "author": "Tony2803.tw",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E4%B8%96%E9%A3%9B2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD%E7%94%B7%E9%9B%99%E5%86%A0%E8%BB%8D.jpg"
+  }
+ },
+ {
+  "slug": "guo-xinwa",
+  "name": "Guo Xinwa",
+  "page": "Guo Xinwa",
+  "country": "China",
+  "birthDate": "2000-01-06",
+  "birthPlace": "Jinzhou, Liaoning, China",
+  "heightCm": null,
+  "handedness": "L",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Guo Xinwa - Indonesia Open 2026.jpg",
+  "links": [
+   "Guo Xinwa"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Guo_Xinwa_-_Indonesia_Open_2026.jpg/500px-Guo_Xinwa_-_Indonesia_Open_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 672,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Guo_Xinwa_-_Indonesia_Open_2026.jpg"
+  }
+ },
+ {
+  "slug": "han-yue",
+  "name": "Han Yue",
+  "page": "Han Yue",
+  "country": "China",
+  "birthDate": "1999-11-18",
+  "birthPlace": "Zhangzhou, Fujian, China",
+  "heightCm": 168,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": null,
+  "links": [
+   "Han Yue"
+  ],
+  "image": null
+ },
+ {
+  "slug": "hiroki-midorikawa",
+  "name": "Hiroki Midorikawa",
+  "page": "Hiroki Midorikawa",
+  "country": "Japan",
+  "birthDate": null,
+  "birthPlace": "Saitama Prefecture, Japan",
+  "heightCm": 161,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": "XD",
+    "date": "2025-10-21"
+   },
+   {
+    "rank": 17,
+    "discipline": "MD",
+    "date": "2026-03-20"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Hiroki Midorikawa 2025.png",
+  "links": [
+   "Hiroki Midorikawa"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hiroki_Midorikawa_2025.png/500px-Hiroki_Midorikawa_2025.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hiroki_Midorikawa_2025.png"
+  }
+ },
+ {
+  "slug": "hsu-yin-hui",
+  "name": "Hsu Yin-hui",
+  "page": "Hsu Yin-hui",
+  "country": "Republic of China (Taiwan)",
+  "birthDate": "2003-03-18",
+  "birthPlace": "Taiwan",
+  "heightCm": 167,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 6,
+    "discipline": "WD",
+    "date": "2026-10-20"
+   },
+   {
+    "rank": 18,
+    "discipline": "XD",
+    "date": "2026-10-27"
+   },
+   {
+    "rank": 19,
+    "discipline": "XD",
+    "date": "2026-04-14"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "許尹鏸2024高雄羽球大師賽.jpg",
+  "links": [
+   "Hsu Yin-hui"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%E8%A8%B1%E5%B0%B9%E9%8F%B82024%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg/500px-%E8%A8%B1%E5%B0%B9%E9%8F%B82024%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 666,
+   "author": "Tony2803.tw",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A8%B1%E5%B0%B9%E9%8F%B82024%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg"
+  }
+ },
+ {
+  "slug": "huang-dongping",
+  "name": "Huang Dongping",
+  "page": "Huang Dongping",
+  "country": "China",
+  "birthDate": "1995-04-30",
+  "birthPlace": "Nan'an, Fujian, China",
+  "heightCm": 165,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 6,
+    "discipline": "WD",
+    "date": "2017-08-24"
+   },
+   {
+    "rank": 1,
+    "discipline": "XD",
+    "date": "2018-04-12"
+   },
+   {
+    "rank": 1,
+    "discipline": "XD",
+    "date": "2024-11-26"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": "XD",
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Huang Dongping"
+  ],
+  "image": null
+ },
+ {
+  "slug": "jia-yifan",
+  "name": "Jia Yifan",
+  "page": "Jia Yifan",
+  "country": "China",
+  "birthDate": "1997-06-29",
+  "birthPlace": "Tianjin, China",
+  "heightCm": 170,
+  "handedness": "L",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "WD",
+    "date": "2017-11-02"
+   },
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2026-06-16"
+   },
+   {
+    "rank": 97,
+    "discipline": "XD",
+    "date": "2016-09-01"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Jia Yifan (portrait).jpg",
+  "links": [
+   "Jia Yifan"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jia_Yifan_%28portrait%29.jpg/500px-Jia_Yifan_%28portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 724,
+   "author": "Fauziananta",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jia_Yifan_(portrait).jpg"
+  }
+ },
+ {
+  "slug": "jiang-zhenbang",
+  "name": "Jiang Zhenbang",
+  "page": "Jiang Zhenbang",
+  "country": "China",
+  "birthDate": "2001-05-28",
+  "birthPlace": "Guilin, Guangxi, China",
+  "heightCm": 184,
+  "handedness": "R",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Jiang Zhenbang 2024 Indonesia Open.png",
+  "links": [
+   "Jiang Zhenbang"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jiang_Zhenbang_2024_Indonesia_Open.png/500px-Jiang_Zhenbang_2024_Indonesia_Open.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 660,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jiang_Zhenbang_2024_Indonesia_Open.png"
+  }
+ },
+ {
+  "slug": "jonatan-christie",
+  "name": "Jonatan Christie",
+  "page": "Jonatan Christie",
+  "country": "Indonesia",
+  "birthDate": "1997-09-15",
+  "birthPlace": "Jakarta, Indonesia",
+  "heightCm": 179,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 359,
+  "losses": 161,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-08-25"
+   }
+  ],
+  "current": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": "2017 Sea Games Badminton - Jonatan Christie .jpg",
+  "links": [
+   "Jonatan Christie"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2017_Sea_Games_Badminton_-_Jonatan_Christie_.jpg/500px-2017_Sea_Games_Badminton_-_Jonatan_Christie_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 428,
+   "author": "WIL",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017_Sea_Games_Badminton_-_Jonatan_Christie_.jpg"
+  }
+ },
+ {
+  "slug": "kento-momota",
+  "name": "Kento Momota",
+  "page": "Kento Momota",
+  "country": "Japan",
+  "birthDate": "1994-09-01",
+  "birthPlace": "Mino, Kagawa, Japan",
+  "heightCm": 175,
+  "handedness": "L",
+  "event": "Men's singles",
+  "wins": 388,
+  "losses": 111,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2018-09-27"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": "Kento Momota 2024.png",
+  "links": [
+   "Kento Momota"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kento_Momota_2024.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 667,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kento_Momota_2024.png"
+  }
+ },
+ {
+  "slug": "kie-nakanishi",
+  "name": "Kie Nakanishi",
+  "page": "Kie Nakanishi",
+  "country": "Japan",
+  "birthDate": "1995-12-24",
+  "birthPlace": "Sagamihara, Kanagawa, Japan",
+  "heightCm": 170,
+  "handedness": "L",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2025-03-11"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-10-20"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Kie Nakanishi - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Kie Nakanishi"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kie_Nakanishi_-_Indonesia_Open_2026_%28cropped%29.jpg/500px-Kie_Nakanishi_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 701,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kie_Nakanishi_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "kim-hye-jeong",
+  "name": "Kim Hye-jeong",
+  "page": "Kim Hye-jeong",
+  "country": "South Korea",
+  "birthDate": "1998-01-03",
+  "birthPlace": "Masan, South Gyeongsang Province, South Korea",
+  "heightCm": 161,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 3,
+    "discipline": "WD",
+    "date": "2022-12-27"
+   },
+   {
+    "rank": 3,
+    "discipline": "WD",
+    "date": "2025-10-21"
+   },
+   {
+    "rank": 49,
+    "discipline": "XD",
+    "date": "2019-03-12"
+   }
+  ],
+  "current": [
+   {
+    "rank": 30,
+    "discipline": "WD",
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Kim Hye-jeong"
+  ],
+  "image": null
+ },
+ {
+  "slug": "kim-won-ho",
+  "name": "Kim Won-ho",
+  "page": "Kim Won-ho",
+  "country": "South Korea",
+  "birthDate": "1999-06-02",
+  "birthPlace": "Suwon, South Korea",
+  "heightCm": 184,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2025-07-22"
+   },
+   {
+    "rank": 9,
+    "discipline": "MD",
+    "date": "2023-01-03"
+   },
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2024-12-31"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Kim Won-ho.jpg",
+  "links": [
+   "Kim Won-ho"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kim_Won-ho.jpg/500px-Kim_Won-ho.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 715,
+   "author": "Tooteroo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kim_Won-ho.jpg"
+  }
+ },
+ {
+  "slug": "kong-hee-yong",
+  "name": "Kong Hee-yong",
+  "page": "Kong Hee-yong",
+  "country": "South Korea",
+  "birthDate": "1996-12-11",
+  "birthPlace": "Daejeon, South Korea",
+  "heightCm": 166,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "WD",
+    "date": "2022-10-04"
+   },
+   {
+    "rank": 3,
+    "discipline": "WD",
+    "date": "2025-10-21"
+   },
+   {
+    "rank": 91,
+    "discipline": "XD",
+    "date": "2015-12-17"
+   }
+  ],
+  "current": [
+   {
+    "rank": 30,
+    "discipline": "WD",
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Kong Hee-yong"
+  ],
+  "image": null
+ },
+ {
+  "slug": "kunlavut-vitidsarn",
+  "name": "Kunlavut Vitidsarn",
+  "page": "Kunlavut Vitidsarn",
+  "country": "Thailand",
+  "birthDate": "2001-05-11",
+  "birthPlace": "Chonburi, Thailand",
+  "heightCm": 177,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 284,
+  "losses": 117,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2025-06-03"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Kunlavut Vitidsarn Indonesia Masters 2025.jpg",
+  "links": [
+   "Kunlavut Vitidsarn"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg/500px-Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg"
+  }
+ },
+ {
+  "slug": "lakshya-sen",
+  "name": "Lakshya Sen",
+  "page": "Lakshya Sen",
+  "country": "India",
+  "birthDate": "2001-08-16",
+  "birthPlace": "Almora, Uttarakhand, India",
+  "heightCm": 180,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 237,
+  "losses": 130,
+  "highest": [
+   {
+    "rank": 6,
+    "discipline": null,
+    "date": "2022-11-08"
+   }
+  ],
+  "current": [
+   {
+    "rank": 9,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Lakshya Sen in 2018.jpg",
+  "links": [
+   "Lakshya Sen"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lakshya_Sen_in_2018.jpg/500px-Lakshya_Sen_in_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lakshya_Sen_in_2018.jpg"
+  }
+ },
+ {
+  "slug": "le-duc-phat",
+  "name": "Lê Đức Phát",
+  "page": "Lê Đức Phát",
+  "country": "Vietnam",
+  "birthDate": "1998-02-01",
+  "birthPlace": "Đồng Nai, Vietnam",
+  "heightCm": 180,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 55,
+    "discipline": null,
+    "date": "2025-02-04"
+   }
+  ],
+  "current": [
+   {
+    "rank": 88,
+    "discipline": null,
+    "date": "2025-11-04"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Lê Đức Phát2023高雄羽球大師賽.jpg",
+  "links": [
+   "Lê Đức Phát"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/L%C3%AA_%C4%90%E1%BB%A9c_Ph%C3%A1t2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg/500px-L%C3%AA_%C4%90%E1%BB%A9c_Ph%C3%A1t2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 333,
+   "author": "Tony2803.tw",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:L%C3%AA_%C4%90%E1%BB%A9c_Ph%C3%A1t2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg"
+  }
+ },
+ {
+  "slug": "le-ngoc-nguyen-nhung",
+  "name": "Lê Ngọc Nguyên Nhung",
+  "page": "Lê Ngọc Nguyên Nhung",
+  "country": "Vietnam",
+  "birthDate": "1984-02-12",
+  "birthPlace": "Ho Chi Minh City, Vietnam",
+  "heightCm": 164,
+  "handedness": "R",
+  "event": "Women's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Lê Ngọc Nguyên Nhung"
+  ],
+  "image": null
+ },
+ {
+  "slug": "le-thu-huyen",
+  "name": "Lê Thu Huyền",
+  "page": "Lê Thu Huyền",
+  "country": "Vietnam",
+  "birthDate": "1994-06-02",
+  "birthPlace": "Hanoi, Vietnam",
+  "heightCm": null,
+  "handedness": null,
+  "event": "Women's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 110,
+    "discipline": "WS",
+    "date": "2014-01-23"
+   },
+   {
+    "rank": 70,
+    "discipline": "WD",
+    "date": "2016-08-11"
+   },
+   {
+    "rank": 98,
+    "discipline": "XD",
+    "date": "2016-08-11"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Lê Thu Huyền"
+  ],
+  "image": null
+ },
+ {
+  "slug": "lee-chong-wei",
+  "name": "Lee Chong Wei",
+  "page": "Lee Chong Wei",
+  "country": "Malaysia",
+  "birthDate": "1982-10-21",
+  "birthPlace": "Bagan Serai, Perak, Malaysia",
+  "heightCm": 172,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 711,
+  "losses": 134,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2006-06-29"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": "Lee Chong Wei, SEA Games 2017 (cropped).jpg",
+  "links": [
+   "Lee Chong Wei"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lee_Chong_Wei%2C_SEA_Games_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 701,
+   "author": "WIL",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei,_SEA_Games_2017_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "lee-so-hee",
+  "name": "Lee So-hee",
+  "page": "Lee So-hee",
+  "country": "South Korea",
+  "birthDate": "1994-06-14",
+  "birthPlace": "Ulsan, South Korea",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "WD",
+    "date": "2024-10-29"
+   },
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2017-11-09"
+   },
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2021-12-21"
+   },
+   {
+    "rank": 35,
+    "discipline": "XD",
+    "date": "2016-06-30"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2026-11-17"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Lee So Hee - Indonesia Open 2017 (cropped).jpg",
+  "links": [
+   "Lee So-hee"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lee_So_Hee_-_Indonesia_Open_2017_%28cropped%29.jpg/500px-Lee_So_Hee_-_Indonesia_Open_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 697,
+   "author": "Fauziananta",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lee_So_Hee_-_Indonesia_Open_2017_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "leo-rolly-carnando",
+  "name": "Leo Rolly Carnando",
+  "page": "Leo Rolly Carnando",
+  "country": "Indonesia",
+  "birthDate": "2001-07-29",
+  "birthPlace": "Klaten, Central Java, Indonesia",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 9,
+    "discipline": "MD",
+    "date": "2023-05-23"
+   },
+   {
+    "rank": 9,
+    "discipline": "MD",
+    "date": "2025-04-15"
+   },
+   {
+    "rank": 175,
+    "discipline": "XD",
+    "date": "2019-03-12"
+   }
+  ],
+  "current": [
+   {
+    "rank": 15,
+    "discipline": "MD",
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Leo Rolly Carnando"
+  ],
+  "image": null
+ },
+ {
+  "slug": "li-shifeng",
+  "name": "Li Shifeng",
+  "page": "Li Shifeng",
+  "country": "China",
+  "birthDate": "2000-01-09",
+  "birthPlace": "Nanchang, Jiangxi, China",
+  "heightCm": 185,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 218,
+  "losses": 84,
+  "highest": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2023-10-31"
+   }
+  ],
+  "current": [
+   {
+    "rank": 22,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Li Shifeng (cropped).jpg",
+  "links": [
+   "Li Shifeng"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Li_Shifeng_%28cropped%29.jpg/500px-Li_Shifeng_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 605,
+   "author": "BugWarp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Li_Shifeng_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "liang-weikeng",
+  "name": "Liang Weikeng",
+  "page": "Liang Weikeng",
+  "country": "China",
+  "birthDate": "2000-11-30",
+  "birthPlace": "Baiyun District, Guangzhou, Guangdong, China",
+  "heightCm": 177,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Liang Weikeng"
+  ],
+  "image": null
+ },
+ {
+  "slug": "lin-chun-yi",
+  "name": "Lin Chun-yi",
+  "page": "Lin Chun-yi (badminton)",
+  "country": "Republic of China (Taiwan)",
+  "birthDate": "1999-10-02",
+  "birthPlace": "Fangliao, Pingtung County, Taiwan",
+  "heightCm": 181,
+  "handedness": "L",
+  "event": "Men's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-03-10"
+   }
+  ],
+  "current": [
+   {
+    "rank": 14,
+    "discipline": null,
+    "date": "2026-11-03"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Lin Chun-yi (badminton) in July 2026.jpg",
+  "links": [
+   "Lin Chun-yi (badminton)"
+  ],
+  "image": null
+ },
+ {
+  "slug": "lin-dan",
+  "name": "Lin Dan",
+  "page": "Lin Dan",
+  "country": "China",
+  "birthDate": "1983-10-14",
+  "birthPlace": "Longyan, Fujian, China",
+  "heightCm": 178,
+  "handedness": "L",
+  "event": "Men's singles",
+  "wins": 662,
+  "losses": 131,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2004-02-26"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": "Lin Dan photp (Cropped).jpg",
+  "links": [
+   "Lin Dan"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lin_Dan_photp_%28Cropped%29.jpg/500px-Lin_Dan_photp_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 750,
+   "author": "Idontknowwhatisit",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lin_Dan_photp_(Cropped).jpg"
+  }
+ },
+ {
+  "slug": "lin-jhih-yun",
+  "name": "Lin Jhih-yun",
+  "page": "Lin Jhih-yun",
+  "country": "Republic of China (Taiwan)",
+  "birthDate": "1999-09-13",
+  "birthPlace": "Taiwan",
+  "heightCm": 160,
+  "handedness": "R",
+  "event": "Women's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 6,
+    "discipline": "WD",
+    "date": "2026-10-20"
+   },
+   {
+    "rank": 76,
+    "discipline": "XD",
+    "date": "2024-03-26"
+   },
+   {
+    "rank": 186,
+    "discipline": "WS",
+    "date": "2020-03-10"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Women's double finalist of YONEX Bendigo International 2024 (2).jpg",
+  "links": [
+   "Lin Jhih-yun"
+  ],
+  "image": null
+ },
+ {
+  "slug": "liu-shengshu",
+  "name": "Liu Shengshu",
+  "page": "Liu Shengshu",
+  "country": "China",
+  "birthDate": "2004-04-08",
+  "birthPlace": "Liaoning, China",
+  "heightCm": 176,
+  "handedness": null,
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2024-10-22"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-10-27"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Liu Shengshu - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Liu Shengshu"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Liu_Shengshu_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 691,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Liu_Shengshu_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "liu-yi",
+  "name": "Liu Yi",
+  "page": "Liu Yi (badminton)",
+  "country": "China",
+  "birthDate": "2003-07-07",
+  "birthPlace": "Anhui, China",
+  "heightCm": 182,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2025-12-16"
+   }
+  ],
+  "current": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Liu Yi (badminton)"
+  ],
+  "image": null
+ },
+ {
+  "slug": "luo-xumin",
+  "name": "Luo Xumin",
+  "page": "Luo Xumin",
+  "country": "China",
+  "birthDate": "2002-08-05",
+  "birthPlace": "Guangdong, China",
+  "heightCm": 168,
+  "handedness": "L",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2025-05-27"
+   }
+  ],
+  "current": [
+   {
+    "rank": 21,
+    "discipline": null,
+    "date": "2026-10-27"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Luo Xumin"
+  ],
+  "image": null
+ },
+ {
+  "slug": "man-wei-chong",
+  "name": "Man Wei Chong",
+  "page": "Man Wei Chong",
+  "country": "Malaysia",
+  "birthDate": "1999-09-05",
+  "birthPlace": "Malacca, Malaysia",
+  "heightCm": 182,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 4,
+    "discipline": "MD",
+    "date": "2025-12-16"
+   },
+   {
+    "rank": 74,
+    "discipline": "XD",
+    "date": "2020-03-17"
+   }
+  ],
+  "current": [
+   {
+    "rank": 11,
+    "discipline": "MD",
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "ManWC PMO2025.jpg",
+  "links": [
+   "Man Wei Chong"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ManWC_PMO2025.jpg/500px-ManWC_PMO2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 625,
+   "author": "Hiroki.loh.st",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ManWC_PMO2025.jpg"
+  }
+ },
+ {
+  "slug": "mathias-christiansen",
+  "name": "Mathias Christiansen",
+  "page": "Mathias Christiansen",
+  "country": "Denmark",
+  "birthDate": "1994-02-20",
+  "birthPlace": "Bornholm, Denmark",
+  "heightCm": 186,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 19,
+    "discipline": "MD",
+    "date": "2017-09-21"
+   },
+   {
+    "rank": 2,
+    "discipline": "XD",
+    "date": "2026-09-08"
+   },
+   {
+    "rank": 4,
+    "discipline": "XD",
+    "date": "2018-10-25"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": "XD",
+    "date": "2026-10-27"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Mathias Christiansen (cropped).jpg",
+  "links": [
+   "Mathias Christiansen"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mathias_Christiansen_%28cropped%29.jpg/500px-Mathias_Christiansen_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 613,
+   "author": "DK MX WINNERS.jpg : Markphelan derivative work: LllC",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mathias_Christiansen_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "mayu-matsumoto",
+  "name": "Mayu Matsumoto",
+  "page": "Mayu Matsumoto",
+  "country": "Japan",
+  "birthDate": "1995-08-07",
+  "birthPlace": "Sapporo, Hokkaido, Japan",
+  "heightCm": 177,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "WD",
+    "date": "2019-04-30"
+   }
+  ],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": "WD",
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Mayu Matsumoto 2018.png",
+  "links": [
+   "Mayu Matsumoto"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mayu_Matsumoto_2018.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 666,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mayu_Matsumoto_2018.png"
+  }
+ },
+ {
+  "slug": "miyu-takahashi",
+  "name": "Miyu Takahashi",
+  "page": "Miyu Takahashi",
+  "country": "Japan",
+  "birthDate": "2002-05-15",
+  "birthPlace": "Inami, Hyōgo, Japan",
+  "heightCm": 168,
+  "handedness": "L",
+  "event": "Women's doubles",
+  "wins": 111,
+  "losses": 29,
+  "highest": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-11-24"
+   }
+  ],
+  "current": [
+   {
+    "rank": 10,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Miyu Takahashi.jpg",
+  "links": [
+   "Miyu Takahashi"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Miyu_Takahashi.jpg/500px-Miyu_Takahashi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 668,
+   "author": "Tony2803.tw",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Miyu_Takahashi.jpg"
+  }
+ },
+ {
+  "slug": "muhammad-reza-pahlevi-isfahani",
+  "name": "Muhammad Reza Pahlevi Isfahani",
+  "page": "Muhammad Reza Pahlevi Isfahani",
+  "country": "Indonesia",
+  "birthDate": "1998-08-06",
+  "birthPlace": "Blitar, East Java, Indonesia",
+  "heightCm": 175,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 14,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Muhammad Reza Pahlevi Isfahani"
+  ],
+  "image": null
+ },
+ {
+  "slug": "muhammad-shohibul-fikri",
+  "name": "Muhammad Shohibul Fikri",
+  "page": "Muhammad Shohibul Fikri",
+  "country": "Indonesia",
+  "birthDate": "1999-11-16",
+  "birthPlace": "Bandung, West Java, Indonesia",
+  "heightCm": 176,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Muhammad Shohibul Fikri"
+  ],
+  "image": null
+ },
+ {
+  "slug": "nguyen-hoang-hai",
+  "name": "Nguyễn Hoàng Hải",
+  "page": "Nguyễn Hoàng Hải (badminton)",
+  "country": "Vietnam",
+  "birthDate": "1986-05-08",
+  "birthPlace": "Thái Bình, Vietnam",
+  "heightCm": 190,
+  "handedness": "R",
+  "event": "Men's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Nguyễn Hoàng Hải (badminton)"
+  ],
+  "image": null
+ },
+ {
+  "slug": "nguyen-quang-minh",
+  "name": "Nguyễn Quang Minh",
+  "page": "Nguyễn Quang Minh",
+  "country": "Vietnam",
+  "birthDate": "1982-12-16",
+  "birthPlace": null,
+  "heightCm": 169,
+  "handedness": null,
+  "event": "Men's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Nguyễn Quang Minh"
+  ],
+  "image": null
+ },
+ {
+  "slug": "nguyen-thuy-linh",
+  "name": "Nguyễn Thùy Linh",
+  "page": "Nguyễn Thùy Linh",
+  "country": "Vietnam",
+  "birthDate": "1997-11-20",
+  "birthPlace": "Phú Thọ, Vietnam",
+  "heightCm": 163,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 186,
+  "losses": 103,
+  "highest": [
+   {
+    "rank": 17,
+    "discipline": null,
+    "date": "2025-09-16"
+   }
+  ],
+  "current": [
+   {
+    "rank": 27,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Nguyễn Thùy Linh"
+  ],
+  "image": null
+ },
+ {
+  "slug": "nguyen-tien-minh",
+  "name": "Nguyễn Tiến Minh",
+  "page": "Nguyễn Tiến Minh",
+  "country": "Vietnam",
+  "birthDate": "1983-02-12",
+  "birthPlace": "Ho Chi Minh City, Vietnam",
+  "heightCm": 169,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 457,
+  "losses": 197,
+  "highest": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2010-12-02"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Nguyen Tien Minh Viet Nam.jpg",
+  "links": [
+   "Nguyễn Tiến Minh"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nguyen_Tien_Minh_Viet_Nam.jpg/500px-Nguyen_Tien_Minh_Viet_Nam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 300,
+   "author": "Hvshopcaulong",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nguyen_Tien_Minh_Viet_Nam.jpg"
+  }
+ },
+ {
+  "slug": "nikolaus-joaquin",
+  "name": "Nikolaus Joaquin",
+  "page": "Nikolaus Joaquin",
+  "country": "Indonesia",
+  "birthDate": "2005-09-14",
+  "birthPlace": "Jakarta, Indonesia",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 10,
+    "discipline": "MD",
+    "date": "2026-06-09"
+   }
+  ],
+  "current": [
+   {
+    "rank": 12,
+    "discipline": "MD",
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Nikolaus_Joaquin_at_Indonesia_Masters_2026.jpg",
+  "links": [
+   "Nikolaus Joaquin"
+  ],
+  "image": null
+ },
+ {
+  "slug": "nur-izzuddin",
+  "name": "Nur Izzuddin",
+  "page": "Nur Izzuddin",
+  "country": "Malaysia",
+  "birthDate": "1997-11-11",
+  "birthPlace": "Muar, Johor, Malaysia",
+  "heightCm": 175,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2025-05-27"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Nur Izzuddin Mohd Rumsani 2023高雄羽球大師賽.jpg",
+  "links": [
+   "Nur Izzuddin"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nur_Izzuddin_Mohd_Rumsani_2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg/500px-Nur_Izzuddin_Mohd_Rumsani_2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 500,
+   "author": "Tony2803.tw",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nur_Izzuddin_Mohd_Rumsani_2023%E9%AB%98%E9%9B%84%E7%BE%BD%E7%90%83%E5%A4%A7%E5%B8%AB%E8%B3%BD.jpg"
+  }
+ },
+ {
+  "slug": "p-v-sindhu",
+  "name": "P. V. Sindhu",
+  "page": "P. V. Sindhu",
+  "country": "India",
+  "birthDate": "1995-07-05",
+  "birthPlace": "Hyderabad, Andhra Pradesh (now Telangana), India",
+  "heightCm": 179,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 539,
+  "losses": 250,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2017-04-06"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "NAC Jewellers Honors Olympic Silver Medalist PV Sindhu.jpg",
+  "links": [
+   "P. V. Sindhu"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg/500px-NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 632,
+   "author": "https://silverscreen.in",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg"
+  }
+ },
+ {
+  "slug": "pearly-tan",
+  "name": "Pearly Tan",
+  "page": "Pearly Tan",
+  "country": "Malaysia",
+  "birthDate": "2000-03-14",
+  "birthPlace": "Alor Setar, Kedah, Malaysia",
+  "heightCm": 164,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2025-07-29"
+   },
+   {
+    "rank": 74,
+    "discipline": "XD",
+    "date": "2020-03-17"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": "WD",
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "The six medallists in the women's doubles (Pearly Tan).jpg",
+  "links": [
+   "Pearly Tan"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_six_medallists_in_the_women%27s_doubles_%28Pearly_Tan%29.jpg/500px-The_six_medallists_in_the_women%27s_doubles_%28Pearly_Tan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 666,
+   "author": "In Vitrio",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Pearly_Tan).jpg"
+  }
+ },
+ {
+  "slug": "pham-cao-cuong",
+  "name": "Phạm Cao Cường",
+  "page": "Phạm Cao Cường",
+  "country": "Vietnam",
+  "birthDate": "1996-05-30",
+  "birthPlace": "Thái Bình Province, Vietnam",
+  "heightCm": 180,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 73,
+    "discipline": null,
+    "date": "2019-01-08"
+   }
+  ],
+  "current": [
+   {
+    "rank": 145,
+    "discipline": null,
+    "date": "2022-02-08"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Phạm Cao Cường"
+  ],
+  "image": null
+ },
+ {
+  "slug": "pham-hong-nam",
+  "name": "Phạm Hồng Nam",
+  "page": "Phạm Hồng Nam",
+  "country": "Vietnam",
+  "birthDate": "1996-04-07",
+  "birthPlace": "Hanoi, Vietnam",
+  "heightCm": 183,
+  "handedness": null,
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 70,
+    "discipline": "MD",
+    "date": "2017-09-28"
+   },
+   {
+    "rank": 98,
+    "discipline": "XD",
+    "date": "2016-08-18"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "Pham-hong-nam-van-dong-vien-cau-long.jpg",
+  "links": [
+   "Phạm Hồng Nam"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pham-hong-nam-van-dong-vien-cau-long.jpg/500px-Pham-hong-nam-van-dong-vien-cau-long.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 750,
+   "author": "QuyenTu",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pham-hong-nam-van-dong-vien-cau-long.jpg"
+  }
+ },
+ {
+  "slug": "pham-nhu-thao",
+  "name": "Phạm Như Thảo",
+  "page": "Phạm Như Thảo",
+  "country": "Vietnam",
+  "birthDate": "1996-05-30",
+  "birthPlace": null,
+  "heightCm": null,
+  "handedness": null,
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 66,
+    "discipline": "WD",
+    "date": "2016-11-10"
+   },
+   {
+    "rank": 33,
+    "discipline": "XD",
+    "date": "2018-09-27"
+   }
+  ],
+  "current": [
+   {
+    "rank": 74,
+    "discipline": "XD",
+    "date": "2021-03-30"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Phạm Như Thảo"
+  ],
+  "image": null
+ },
+ {
+  "slug": "pornpawee-chochuwong",
+  "name": "Pornpawee Chochuwong",
+  "page": "Pornpawee Chochuwong",
+  "country": "Thailand",
+  "birthDate": "1998-01-22",
+  "birthPlace": "Rayong, Thailand",
+  "heightCm": 170,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 6,
+    "discipline": null,
+    "date": "2025-02-04"
+   }
+  ],
+  "current": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Pornpawee Chochuwong.jpg",
+  "links": [
+   "Pornpawee Chochuwong"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pornpawee_Chochuwong.jpg/500px-Pornpawee_Chochuwong.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 552,
+   "author": "WIL",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pornpawee_Chochuwong.jpg"
+  }
+ },
+ {
+  "slug": "ratchanok-intanon",
+  "name": "Ratchanok Intanon",
+  "page": "Ratchanok Intanon",
+  "country": "Thailand",
+  "birthDate": "1995-02-05",
+  "birthPlace": "Yasothon, Thailand",
+  "heightCm": 169,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": 603,
+  "losses": 280,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2016-04-21"
+   }
+  ],
+  "current": [
+   {
+    "rank": 8,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Ratchanok Intanon Indonesia Masters 2025.jpg",
+  "links": [
+   "Ratchanok Intanon"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ratchanok_Intanon_Indonesia_Masters_2025.jpg/500px-Ratchanok_Intanon_Indonesia_Masters_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ratchanok_Intanon_Indonesia_Masters_2025.jpg"
+  }
+ },
+ {
+  "slug": "raymond-indra",
+  "name": "Raymond Indra",
+  "page": "Raymond Indra",
+  "country": "Indonesia",
+  "birthDate": "2004-04-24",
+  "birthPlace": "Bandung, West Java, Indonesia",
+  "heightCm": 172,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 10,
+    "discipline": "MD",
+    "date": "2026-06-09"
+   },
+   {
+    "rank": 165,
+    "discipline": "XD",
+    "date": "2025-09-02"
+   }
+  ],
+  "current": [
+   {
+    "rank": 12,
+    "discipline": "MD",
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Raymond_Indra_at_the_2025_Australia_Open.jpeg",
+  "links": [
+   "Raymond Indra"
+  ],
+  "image": null
+ },
+ {
+  "slug": "rin-iwanaga",
+  "name": "Rin Iwanaga",
+  "page": "Rin Iwanaga",
+  "country": "Japan",
+  "birthDate": "1999-05-21",
+  "birthPlace": "Yanai, Yamaguchi, Japan",
+  "heightCm": 166,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2025-03-11"
+   }
+  ],
+  "current": [
+   {
+    "rank": 5,
+    "discipline": null,
+    "date": "2026-10-20"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Rin Iwanaga - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Rin Iwanaga"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Rin_Iwanaga_-_Indonesia_Open_2026_%28cropped%29.jpg/500px-Rin_Iwanaga_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 693,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rin_Iwanaga_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "sabar-karyaman-gutama",
+  "name": "Sabar Karyaman Gutama",
+  "page": "Sabar Karyaman Gutama",
+  "country": "Indonesia",
+  "birthDate": "1996-01-08",
+  "birthPlace": "Sumedang, West Java, Indonesia",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 7,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 14,
+    "discipline": "MD",
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Sabar Karyaman Gutama (INA) 2024.jpg",
+  "links": [
+   "Sabar Karyaman Gutama"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sabar_Karyaman_Gutama_%28INA%29_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 638,
+   "author": "SPOTV Media Pte Ltd",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sabar_Karyaman_Gutama_(INA)_2024.jpg"
+  }
+ },
+ {
+  "slug": "satwiksairaj-rankireddy",
+  "name": "Satwiksairaj Rankireddy",
+  "page": "Satwiksairaj Rankireddy",
+  "country": "India",
+  "birthDate": "2000-08-13",
+  "birthPlace": "Amalapuram, Andhra Pradesh, India",
+  "heightCm": 184,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2023-10-10"
+   }
+  ],
+  "current": [
+   {
+    "rank": 6,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Satwiksairaj Rankireddy interacting with PM Narendra Modi after the Commonwealth Games in August 2022 (cropped).jpg",
+  "links": [
+   "Satwiksairaj Rankireddy"
+  ],
+  "image": null
+ },
+ {
+  "slug": "seo-seung-jae",
+  "name": "Seo Seung-jae",
+  "page": "Seo Seung-jae",
+  "country": "South Korea",
+  "birthDate": "1997-09-04",
+  "birthPlace": "Buan, North Jeolla Province, South Korea",
+  "heightCm": 182,
+  "handedness": "L",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2025-07-22"
+   },
+   {
+    "rank": 7,
+    "discipline": "MD",
+    "date": "2019-11-19"
+   },
+   {
+    "rank": 2,
+    "discipline": "XD",
+    "date": "2024-03-12"
+   },
+   {
+    "rank": 5,
+    "discipline": "XD",
+    "date": "2018-05-17"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Seo Seung-jae (KOR) 2024.jpg",
+  "links": [
+   "Seo Seung-jae"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Seo_Seung-jae_%28KOR%29_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 658,
+   "author": "SPOTV Media Pte Ltd",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seo_Seung-jae_(KOR)_2024.jpg"
+  }
+ },
+ {
+  "slug": "shi-yuqi",
+  "name": "Shi Yuqi",
+  "page": "Shi Yuqi",
+  "country": "China",
+  "birthDate": "1996-02-28",
+  "birthPlace": "Nantong, Jiangsu, China",
+  "heightCm": 184,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 380,
+  "losses": 112,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2024-06-11"
+   }
+  ],
+  "current": [
+   {
+    "rank": 11,
+    "discipline": null,
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Shi Yuqi - Indonesia Open 2018.jpg",
+  "links": [
+   "Shi Yuqi"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shi_Yuqi_-_Indonesia_Open_2018.jpg/500px-Shi_Yuqi_-_Indonesia_Open_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 334,
+   "author": "Fauzi Ananta",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shi_Yuqi_-_Indonesia_Open_2018.jpg"
+  }
+ },
+ {
+  "slug": "soh-wooi-yik",
+  "name": "Soh Wooi Yik",
+  "page": "Soh Wooi Yik",
+  "country": "Malaysia",
+  "birthDate": "1998-02-17",
+  "birthPlace": "Kuala Lumpur, Malaysia",
+  "heightCm": 185,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2023-01-24"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": "Soh Wooi Yik PMO2025.jpg",
+  "links": [
+   "Soh Wooi Yik"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Soh_Wooi_Yik_PMO2025.jpg/500px-Soh_Wooi_Yik_PMO2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "Hiroki.loh.st",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Soh_Wooi_Yik_PMO2025.jpg"
+  }
+ },
+ {
+  "slug": "supissara-paewsampran",
+  "name": "Supissara Paewsampran",
+  "page": "Supissara Paewsampran",
+  "country": "Thailand",
+  "birthDate": "1999-11-18",
+  "birthPlace": "Nakhon Pathom, Thailand",
+  "heightCm": 163,
+  "handedness": null,
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 17,
+    "discipline": "WD",
+    "date": "2023-05-23"
+   },
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2025-07-22"
+   }
+  ],
+  "current": [
+   {
+    "rank": 6,
+    "discipline": "XD",
+    "date": "2026-12-01"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Supissara Paewsampran - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Supissara Paewsampran"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Supissara_Paewsampran_-_Indonesia_Open_2026_%28cropped%29.jpg/500px-Supissara_Paewsampran_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 676,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Supissara_Paewsampran_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "takuro-hoki",
+  "name": "Takuro Hoki",
+  "page": "Takuro Hoki",
+  "country": "Japan",
+  "birthDate": "1995-08-14",
+  "birthPlace": "Yanai, Yamaguchi Prefecture, Japan",
+  "heightCm": 166,
+  "handedness": null,
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2022-09-20"
+   },
+   {
+    "rank": 19,
+    "discipline": "XD",
+    "date": "2019-07-09"
+   }
+  ],
+  "current": [
+   {
+    "rank": 9,
+    "discipline": "MD",
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Takuro Hoki"
+  ],
+  "image": null
+ },
+ {
+  "slug": "tan-ning",
+  "name": "Tan Ning",
+  "page": "Tan Ning (badminton)",
+  "country": "China",
+  "birthDate": "2003-04-03",
+  "birthPlace": "Changsha, Hunan, China",
+  "heightCm": 168,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2024-10-22"
+   }
+  ],
+  "current": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2026-10-27"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Tan Ning - Indonesia Open 2026 (cropped).jpg",
+  "links": [
+   "Tan Ning (badminton)"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tan_Ning_-_Indonesia_Open_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "width": 500,
+   "height": 731,
+   "author": "Griff88",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tan_Ning_-_Indonesia_Open_2026_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "tee-kai-wun",
+  "name": "Tee Kai Wun",
+  "page": "Tee Kai Wun",
+  "country": "Malaysia",
+  "birthDate": "2000-04-17",
+  "birthPlace": "Malacca, Malaysia",
+  "heightCm": 173,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 4,
+    "discipline": null,
+    "date": "2025-12-16"
+   }
+  ],
+  "current": [
+   {
+    "rank": 11,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "TeeKW PMO2025.jpg",
+  "links": [
+   "Tee Kai Wun"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/TeeKW_PMO2025.jpg/500px-TeeKW_PMO2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 625,
+   "author": "Hiroki.loh.st",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TeeKW_PMO2025.jpg"
+  }
+ },
+ {
+  "slug": "thinaah-muralitharan",
+  "name": "Thinaah Muralitharan",
+  "page": "Thinaah Muralitharan",
+  "country": "Malaysia",
+  "birthDate": "1998-01-03",
+  "birthPlace": "Klang, Selangor, Malaysia",
+  "heightCm": 164,
+  "handedness": "R",
+  "event": "Women's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2025-07-29"
+   },
+   {
+    "rank": 282,
+    "discipline": "XD",
+    "date": "2020-03-03"
+   }
+  ],
+  "current": [
+   {
+    "rank": 4,
+    "discipline": "WD",
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "The six medallists in the women's doubles (Thinaah Muralitharan).jpg",
+  "links": [
+   "Thinaah Muralitharan"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/The_six_medallists_in_the_women%27s_doubles_%28Thinaah_Muralitharan%29.jpg/500px-The_six_medallists_in_the_women%27s_doubles_%28Thinaah_Muralitharan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 667,
+   "author": "In Vitrio",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Thinaah_Muralitharan).jpg"
+  }
+ },
+ {
+  "slug": "thom-gicquel",
+  "name": "Thom Gicquel",
+  "page": "Thom Gicquel",
+  "country": "France",
+  "birthDate": "1999-01-12",
+  "birthPlace": "Tours, France",
+  "heightCm": 186,
+  "handedness": "R",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2026-10-27"
+   },
+   {
+    "rank": 50,
+    "discipline": "MD",
+    "date": "2018-10-25"
+   }
+  ],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": "XD",
+    "date": "2026-11-03"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Thom Gicquel (FRA) 2024.jpg",
+  "links": [
+   "Thom Gicquel"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Thom_Gicquel_%28FRA%29_2024.jpg/500px-Thom_Gicquel_%28FRA%29_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 635,
+   "author": "Kuberzog",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thom_Gicquel_(FRA)_2024.jpg"
+  }
+ },
+ {
+  "slug": "toh-ee-wei",
+  "name": "Toh Ee Wei",
+  "page": "Toh Ee Wei",
+  "country": "Malaysia",
+  "birthDate": "2000-09-18",
+  "birthPlace": "Malacca, Malaysia",
+  "heightCm": 162,
+  "handedness": "R",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 30,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Toh Ee Wei at the 2023 Taipei Open.jpg",
+  "links": [
+   "Toh Ee Wei"
+  ],
+  "image": null
+ },
+ {
+  "slug": "tran-thanh-hai",
+  "name": "Trần Thanh Hải",
+  "page": "Trần Thanh Hải",
+  "country": "Vietnam",
+  "birthDate": "1982-09-18",
+  "birthPlace": null,
+  "heightCm": 163,
+  "handedness": null,
+  "event": "Men's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 127,
+    "discipline": "XD",
+    "date": "2004-11-25"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Trần Thanh Hải"
+  ],
+  "image": null
+ },
+ {
+  "slug": "viktor-axelsen",
+  "name": "Viktor Axelsen",
+  "page": "Viktor Axelsen",
+  "country": "Denmark",
+  "birthDate": "1994-01-04",
+  "birthPlace": "Odense, Denmark",
+  "heightCm": 194,
+  "handedness": "R",
+  "event": "Men's singles",
+  "wins": 572,
+  "losses": 160,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2017-09-28"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": "Viktor Axelsen - Indonesia Masters 2018.jpg",
+  "links": [
+   "Viktor Axelsen"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Viktor_Axelsen_-_Indonesia_Masters_2018.jpg/500px-Viktor_Axelsen_-_Indonesia_Masters_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 444,
+   "author": "Fauziananta",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Viktor_Axelsen_-_Indonesia_Masters_2018.jpg"
+  }
+ },
+ {
+  "slug": "vu-thi-anh-thu",
+  "name": "Vũ Thị Anh Thư",
+  "page": "Vũ Thị Anh Thư",
+  "country": "Vietnam",
+  "birthDate": "2001-07-16",
+  "birthPlace": "Đồng Nai, Ho Chi Minh City, Vietnam",
+  "heightCm": null,
+  "handedness": "L",
+  "event": "Women's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 99,
+    "discipline": null,
+    "date": "2023-06-20"
+   }
+  ],
+  "current": [],
+  "retired": false,
+  "imageFile": "2018-10-12 Badminton Mixed International Team Final match 6 at 2018 Summer Youth Olympics by Sandro Halank–003.jpg",
+  "links": [
+   "Vũ Thị Anh Thư"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2018-10-12_Badminton_Mixed_International_Team_Final_match_6_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93003.jpg/500px-2018-10-12_Badminton_Mixed_International_Team_Final_match_6_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 644,
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-10-12_Badminton_Mixed_International_Team_Final_match_6_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93003.jpg"
+  }
+ },
+ {
+  "slug": "vu-thi-trang",
+  "name": "Vũ Thị Trang",
+  "page": "Vũ Thị Trang",
+  "country": "Vietnam",
+  "birthDate": "1992-05-19",
+  "birthPlace": "Lạng Giang, Bắc Giang, Vietnam",
+  "heightCm": 165,
+  "handedness": "R",
+  "event": "Women's singles & doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 34,
+    "discipline": "WS",
+    "date": "2017-06-08"
+   },
+   {
+    "rank": 53,
+    "discipline": "WD",
+    "date": "2017-03-23"
+   }
+  ],
+  "current": [
+   {
+    "rank": 93,
+    "discipline": "WS",
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Vu-thi-trang-vđv-cau-long.jpg",
+  "links": [
+   "Vũ Thị Trang"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Vu-thi-trang-v%C4%91v-cau-long.jpg/500px-Vu-thi-trang-v%C4%91v-cau-long.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 578,
+   "author": "QuyenTu",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vu-thi-trang-v%C4%91v-cau-long.jpg"
+  }
+ },
+ {
+  "slug": "wang-chang",
+  "name": "Wang Chang",
+  "page": "Wang Chang (badminton)",
+  "country": "China",
+  "birthDate": "2001-05-07",
+  "birthPlace": "Ningbo, Zhejiang, China",
+  "heightCm": 181,
+  "handedness": "R",
+  "event": "Men's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2026-11-10"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Wang Chang (badminton)"
+  ],
+  "image": null
+ },
+ {
+  "slug": "wang-zhiyi",
+  "name": "Wang Zhiyi",
+  "page": "Wang Zhiyi",
+  "country": "China",
+  "birthDate": "2000-04-29",
+  "birthPlace": "Shashi, Jingzhou, China",
+  "heightCm": 171,
+  "handedness": "R",
+  "event": "Women's singles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2024-11-19"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-12-22"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Wang Zhiyi (cropped).jpeg",
+  "links": [
+   "Wang Zhiyi"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wang_Zhiyi_%28cropped%29.jpeg/500px-Wang_Zhiyi_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 733,
+   "author": "BugWarp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wang_Zhiyi_(cropped).jpeg"
+  }
+ },
+ {
+  "slug": "wei-yaxin",
+  "name": "Wei Yaxin",
+  "page": "Wei Yaxin",
+  "country": "China",
+  "birthDate": "2000-04-18",
+  "birthPlace": "Changsha, Hunan, China",
+  "heightCm": 175,
+  "handedness": "L",
+  "event": "Mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2025-03-18"
+   }
+  ],
+  "current": [
+   {
+    "rank": 2,
+    "discipline": null,
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Wei Yaxin 2024 Indonesia Open.png",
+  "links": [
+   "Wei Yaxin"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Wei_Yaxin_2024_Indonesia_Open.png/500px-Wei_Yaxin_2024_Indonesia_Open.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 696,
+   "author": "Jurnal Bulutangkis",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wei_Yaxin_2024_Indonesia_Open.png"
+  }
+ },
+ {
+  "slug": "yugo-kobayashi",
+  "name": "Yugo Kobayashi",
+  "page": "Yugo Kobayashi",
+  "country": "Japan",
+  "birthDate": "1995-07-10",
+  "birthPlace": "Miyagi Prefecture, Japan",
+  "heightCm": 175,
+  "handedness": "L",
+  "event": "Men's & mixed doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": "MD",
+    "date": "2022-09-20"
+   },
+   {
+    "rank": 25,
+    "discipline": "XD",
+    "date": "2018-08-09"
+   }
+  ],
+  "current": [
+   {
+    "rank": 9,
+    "discipline": "MD",
+    "date": "2026-12-15"
+   }
+  ],
+  "retired": false,
+  "imageFile": null,
+  "links": [
+   "Yugo Kobayashi"
+  ],
+  "image": null
+ },
+ {
+  "slug": "yuki-fukushima",
+  "name": "Yuki Fukushima",
+  "page": "Yuki Fukushima",
+  "country": "Japan",
+  "birthDate": "1993-05-06",
+  "birthPlace": "Yatsushiro, Kumamoto, Japan",
+  "heightCm": 164,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 1,
+    "discipline": null,
+    "date": "2018-06-21"
+   }
+  ],
+  "current": [
+   {
+    "rank": 3,
+    "discipline": null,
+    "date": "2026-10-06"
+   }
+  ],
+  "retired": false,
+  "imageFile": "Yuki Fukushima (JPN) (cropped).jpg",
+  "links": [
+   "Yuki Fukushima"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Yuki_Fukushima_%28JPN%29_%28cropped%29.jpg/500px-Yuki_Fukushima_%28JPN%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 500,
+   "height": 585,
+   "author": "Nardisoero",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yuki_Fukushima_(JPN)_(cropped).jpg"
+  }
+ },
+ {
+  "slug": "zhang-shuxian",
+  "name": "Zhang Shuxian",
+  "page": "Zhang Shuxian",
+  "country": "China",
+  "birthDate": "2000-01-02",
+  "birthPlace": "Luzhou, Sichuan, China",
+  "heightCm": null,
+  "handedness": "R",
+  "event": "Women's doubles",
+  "wins": null,
+  "losses": null,
+  "highest": [
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2026-06-16"
+   },
+   {
+    "rank": 2,
+    "discipline": "WD",
+    "date": "2023-05-23"
+   },
+   {
+    "rank": 30,
+    "discipline": "XD",
+    "date": "2022-12-27"
+   }
+  ],
+  "current": [],
+  "retired": true,
+  "imageFile": null,
+  "links": [
+   "Zhang Shuxian"
+  ],
+  "image": null
+ }
+]

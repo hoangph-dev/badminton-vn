@@ -5,20 +5,20 @@ import { SectionHeading } from "./section-heading";
 
 const faqs = [
   {
-    q: "Mua qua link của kênh có đắt hơn không?",
-    a: "Không. Giá bạn trả giống hệt khi tự tìm trên TikTok Shop. Kênh nhận một khoản hoa hồng nhỏ từ sàn để duy trì việc quay video.",
+    q: "Thông tin trên trang lấy từ đâu?",
+    a: "Từ Wikipedia tiếng Anh, được hệ thống tự động kiểm tra mỗi ngày. Mỗi trang đều ghi nguồn và ngày kiểm tra gần nhất.",
   },
   {
-    q: "Đồ trong danh sách có phải kênh dùng thật không?",
-    a: "Những món gắn nhãn “Kênh đang dùng” là đồ kênh dùng khi quay. Các món còn lại được chọn dựa trên đánh giá của cộng đồng và trải nghiệm thực tế.",
+    q: "Sao không có giờ của từng trận?",
+    a: "Hiện chưa có nguồn miễn phí và ổn định cho giờ từng trận, nên trang chỉ ghi ngày diễn ra giải. Lịch chi tiết theo ngày có trên trang chính thức của BWF.",
   },
   {
-    q: "Kênh có nhận review sản phẩm không?",
-    a: `Có. Thương hiệu và shop vui lòng nhắn tin trực tiếp qua TikTok ${site.tiktok.handle}. Kênh chỉ nhận review khi được dùng thử thật.`,
+    q: "Khi nào có kết quả của một giải?",
+    a: "Sau trận chung kết, khi Wikipedia cập nhật và hệ thống kiểm tra lại. Thông tin có thể chậm hoặc sai sót, hãy đối chiếu với BWF khi cần chính xác tuyệt đối.",
   },
   {
-    q: "Video trên kênh lấy từ đâu?",
-    a: "Các video được cắt từ những trận đấu hay tại các giải BWF lớn. Toàn bộ bản quyền trận đấu thuộc về BWF và các đơn vị phát sóng; kênh chỉ biên tập lại để người xem dễ theo dõi.",
+    q: "Trang này có phải của BWF không?",
+    a: `Không. Đây là trang của kênh TikTok ${site.tiktok.handle}, không liên kết với BWF. Bản quyền trận đấu thuộc về BWF và các đơn vị phát sóng.`,
   },
 ];
 

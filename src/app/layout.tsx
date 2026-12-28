@@ -13,7 +13,7 @@ const beVietnam = Be_Vietnam_Pro({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: `${site.name} – ${site.tagline}`,
+  title: { default: `${site.tagline} | ${site.name}`, template: `%s | ${site.name}` },
   description: site.description,
   openGraph: {
     title: site.name,

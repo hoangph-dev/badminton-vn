@@ -42,8 +42,7 @@ export function SiteFooter() {
           </div>
         </div>
         <p className="mt-10 border-t pt-6 text-xs text-muted-foreground">
-          Một số liên kết trên trang là liên kết tiếp thị (affiliate). Khi bạn mua qua các liên kết
-          này, {site.name} có thể nhận hoa hồng từ sàn mà bạn không phải trả thêm chi phí. ©{" "}
+          Trang không liên kết với BWF. Dữ liệu từ Wikipedia theo giấy phép CC BY-SA 4.0. ©{" "}
           {new Date().getFullYear()} {site.name}.
         </p>
       </div>

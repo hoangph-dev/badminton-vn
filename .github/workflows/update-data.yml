@@ -1,0 +1,38 @@
+name: Cập nhật dữ liệu cầu lông
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # 03:17 giờ Việt Nam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run data:test
+      # Một nguồn lỗi vẫn lưu phần dữ liệu hợp lệ; bước cuối mới báo lỗi.
+      - id: update
+        run: npm run data:update
+        continue-on-error: true
+      - name: Commit nếu có thay đổi
+        run: |
+          git add src/data/generated
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cập nhật dữ liệu cầu lông"
+          git push
+      - name: Báo lỗi nếu nguồn có vấn đề
+        if: steps.update.outcome == 'failure'
+        run: exit 1
