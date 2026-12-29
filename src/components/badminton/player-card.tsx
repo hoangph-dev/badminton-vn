@@ -9,44 +9,45 @@ export function PlayerCard({ player: p }: { player: PlayerSummary }) {
   return (
     <Link
       href={`/tay-vot/${p.slug}`}
-      className="group relative block overflow-hidden rounded-2xl bg-brand-ink shadow-sm transition-[translate,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+      className="group flex h-full flex-col overflow-hidden rounded-xl border bg-card transition-[translate,border-color] duration-300 hover:-translate-y-1.5 hover:border-brand-ink"
     >
-      <PlayerTransition slug={p.slug}>
-        <PlayerPhoto
-          player={p}
-          className="aspect-[3/4] w-full transition-transform duration-500 group-hover:scale-105"
-        />
-      </PlayerTransition>
-      {p.rank && (
-        <span
-          title={`Cập nhật ${formatDate(p.rank.date)}`}
-          className="absolute left-3 top-3 rounded-xl bg-brand-yellow px-2.5 py-1 text-sm font-extrabold text-brand-ink shadow-lg"
-        >
-          Hạng {p.rank.rank}
-        </span>
-      )}
-      {p.titles > 0 && (
-        <span className="absolute right-3 top-3 flex items-center gap-1 rounded-xl bg-brand-ink/80 px-2.5 py-1 text-sm font-bold text-brand-yellow">
-          <Trophy aria-hidden className="size-4" /> {p.titles}
-          <span className="sr-only"> danh hiệu</span>
-        </span>
-      )}
-      <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-brand-ink via-brand-ink/85 to-transparent p-3 pt-14 text-white sm:p-4 sm:pt-16">
-        <h3 className="font-bold leading-tight sm:text-lg">{p.name}</h3>
-        <p className="mt-0.5 text-sm text-white/85">
+      <div className="relative overflow-hidden">
+        <PlayerTransition slug={p.slug}>
+          <PlayerPhoto
+            player={p}
+            className="aspect-[4/5] w-full [--court-radius:calc(var(--radius)*1.4)] transition-transform duration-500 group-hover:scale-105"
+          />
+        </PlayerTransition>
+        {p.rank && (
+          <span
+            title={`Cập nhật ${formatDate(p.rank.date)}`}
+            className="absolute bottom-0 left-0 rounded-tr-lg bg-brand-yellow px-3 py-1 text-sm font-extrabold text-brand-ink"
+          >
+            Hạng {p.rank.rank}
+          </span>
+        )}
+      </div>
+      <div className="flex-1 p-3 sm:p-4">
+        <div className="flex items-start justify-between gap-2">
+          <h3 className="font-bold leading-tight sm:text-lg">{p.name}</h3>
+          {p.titles > 0 && (
+            <span className="flex shrink-0 items-center gap-1 text-sm font-bold text-ochre">
+              <Trophy aria-hidden className="size-4" /> {p.titles}
+              <span className="sr-only"> danh hiệu</span>
+            </span>
+          )}
+        </div>
+        <p className="mt-0.5 text-sm text-muted-foreground">
           {p.country}
           {p.retired && " · Đã giải nghệ"}
         </p>
-        <div className="mt-2 flex flex-wrap gap-1">
+        <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
           {p.disciplines.map((d) => (
-            <span
-              key={d}
-              className={`rounded-full px-2 py-0.5 text-xs font-semibold ${disciplineTone(d).solid}`}
-            >
+            <span key={d} className={`text-sm font-semibold ${disciplineTone(d).text}`}>
               {disciplineLabel[d]}
             </span>
           ))}
-        </div>
+        </p>
       </div>
     </Link>
   );

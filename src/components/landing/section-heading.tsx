@@ -18,7 +18,7 @@ export function SectionHeading({
       <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-balance md:text-4xl">
         {title}
       </h2>
-      {description && <p className={`mt-3 ${dark ? "text-white/75" : "text-muted-foreground"}`}>{description}</p>}
+      {description && <p className={`mt-3 ${dark ? "text-brand-mist" : "text-muted-foreground"}`}>{description}</p>}
     </Reveal>
   );
 }

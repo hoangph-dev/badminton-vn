@@ -8,16 +8,16 @@ export function SiteFooter() {
   return (
     <footer className="border-t pb-24 sm:pb-0">
       <div className="mx-auto max-w-6xl px-4 py-14">
-        <Reveal direction="scale" className="rounded-3xl bg-linear-to-br from-brand via-teal-700 to-blue-800 px-6 py-10 text-center text-white md:py-14">
+        <Reveal direction="scale" className="court-inset rounded-2xl bg-brand-yellow px-6 py-12 text-center text-brand-ink md:py-14">
           <h2 className="text-3xl font-extrabold tracking-tight text-balance md:text-4xl">
             Follow để không bỏ lỡ trận nào
           </h2>
-          <p className="mx-auto mt-3 max-w-xl text-white/80">
+          <p className="mx-auto mt-3 max-w-xl font-medium">
             Những trận cầu lông BWF hay nhất được cắt gọn, cập nhật liên tục trên TikTok.
           </p>
           <Button
             asChild
-            className="mt-6 h-12 rounded-full bg-brand-yellow px-8 text-base font-bold text-brand-ink hover:bg-brand-yellow/90"
+            className="mt-6 h-12 bg-brand-ink px-8 text-base font-bold text-white hover:bg-brand-deep"
           >
             <a href={site.tiktok.url} target="_blank" rel="noopener noreferrer">
               Follow {site.tiktok.handle}

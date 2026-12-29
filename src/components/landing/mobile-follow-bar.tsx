@@ -8,7 +8,7 @@ import { LogoMark } from "./logo";
 export function MobileFollowBar() {
   return (
     <m.div
-      className="fixed inset-x-0 bottom-0 z-40 border-t bg-background/95 p-3 backdrop-blur sm:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 border-t bg-card p-3 sm:hidden"
       initial={{ y: "100%" }}
       animate={{ y: 0 }}
       transition={{ type: "spring", stiffness: 260, damping: 28, delay: 1 }}
@@ -19,7 +19,7 @@ export function MobileFollowBar() {
           <p className="truncate text-sm font-bold">{site.tiktok.handle}</p>
           <p className="truncate text-xs text-muted-foreground">Highlight cầu lông BWF</p>
         </div>
-        <Button asChild className="h-10 rounded-full px-5 font-bold">
+        <Button asChild className="h-10 px-5 font-bold">
           <a href={site.tiktok.url} target="_blank" rel="noopener noreferrer">
             Follow
           </a>

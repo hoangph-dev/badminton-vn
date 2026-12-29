@@ -26,7 +26,7 @@ function Choices<T extends string | number>({
           variant={option === value ? "default" : "outline"}
           aria-pressed={option === value}
           onClick={() => onChange(option)}
-          className="rounded-full px-4"
+          className="px-4"
         >
           {option}
         </Button>
@@ -69,7 +69,7 @@ export function Calendar({
           <select
             value={activeMonth}
             onChange={(e) => setMonth(e.target.value)}
-            className="h-9 rounded-full border bg-card px-3"
+            className="h-9 rounded-lg border border-input bg-card px-3"
           >
             {[ALL, ...months].map((m) => (
               <option key={m}>{m}</option>

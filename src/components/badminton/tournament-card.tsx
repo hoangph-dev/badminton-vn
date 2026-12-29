@@ -15,16 +15,16 @@ export function TournamentCard({ tournament: t }: { tournament: TournamentSummar
   return (
     <Link
       href={`/giai/${t.slug}`}
-      className="group flex h-full overflow-hidden rounded-2xl border bg-card shadow-sm transition-shadow hover:shadow-xl"
+      className="group flex h-full overflow-hidden rounded-xl border bg-card transition-colors hover:border-brand-ink"
     >
       <span
         aria-hidden
-        className={`flex w-20 shrink-0 flex-col items-center justify-center bg-linear-to-br ${tone.gradient}`}
+        className={`flex w-20 shrink-0 flex-col items-center justify-center court-inset [--court-radius:calc(var(--radius)*1.4)] ${tone.solid}`}
       >
-        <span className="text-3xl font-extrabold text-white drop-shadow-md transition-transform duration-300 group-hover:scale-125">
+        <span className="text-3xl font-extrabold transition-transform duration-300 group-hover:scale-115">
           {day}
         </span>
-        <span className="text-xs font-bold text-white drop-shadow-md">Thg {month}</span>
+        <span className="text-xs font-bold">Thg {month}</span>
       </span>
       <div className="min-w-0 flex-1 p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">

@@ -53,12 +53,12 @@ export default function Home() {
 
         <Leaderboard />
 
-        <section className="bg-linear-to-b from-amber-50 to-emerald-50 py-16 md:py-20">
+        <section className="bg-butter py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4">
             <SectionHeading eyebrow="Tay vợt" title="Tay vợt Việt Nam" />
             <Stagger className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
               {vietnamesePlayers.slice(0, 4).map((p) => (
-                <StaggerItem key={p.slug}>
+                <StaggerItem key={p.slug} className="h-full">
                   <PlayerCard player={summarize(p, today)} />
                 </StaggerItem>
               ))}
@@ -76,11 +76,11 @@ export default function Home() {
               {latestResults(3).map((t) => (
                 <StaggerItem
                   key={t.slug}
-                  className="relative overflow-hidden rounded-2xl border bg-card p-5 pt-7 shadow-sm"
+                  className="relative overflow-hidden rounded-xl border bg-card p-5 pt-7"
                 >
                   <span
                     aria-hidden
-                    className={`absolute inset-x-0 top-0 h-2 bg-linear-to-r ${levelTone(t.level).gradient}`}
+                    className={`absolute inset-x-0 top-0 h-2 ${levelTone(t.level).solid}`}
                   />
                   <h3 className="text-lg font-bold">
                     <Link href={`/giai/${t.slug}`} className="hover:text-primary hover:underline">

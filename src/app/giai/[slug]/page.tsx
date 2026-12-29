@@ -67,11 +67,10 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <div className={`relative overflow-hidden rounded-3xl bg-linear-to-br ${levelTone(t.level).gradient}`}>
-        <div aria-hidden className="absolute inset-0 bg-brand-ink/55" />
-        <div className="relative p-6 text-white md:p-10">
+      <div className={`court-inset rounded-2xl ${levelTone(t.level).solid}`}>
+        <div className="p-7 md:p-12">
           <div className="flex flex-wrap items-center gap-2">
-            <span className={`rounded-full px-3 py-1 text-xs font-bold ${levelTone(t.level).solid}`}>
+            <span className="rounded-md bg-white px-2.5 py-1 text-xs font-bold text-brand-ink">
               {t.level}
             </span>
             <StatusBadge status={status} />
@@ -84,14 +83,14 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
               Còn{" "}
               <CountUp
                 value={daysBetween(today, t.start)}
-                className="text-5xl font-extrabold text-brand-yellow"
+                className="text-6xl font-extrabold"
               />{" "}
               ngày nữa
             </p>
           )}
         </div>
       </div>
-      <dl className="mt-6 grid gap-4 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-3">
+      <dl className="mt-6 grid gap-4 rounded-xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-3">
         {facts.map(([label, value]) => (
           <div key={label}>
             <dt className="text-sm text-muted-foreground">{label}</dt>
@@ -107,11 +106,11 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
             <StaggerItem
               as="li"
               key={r.discipline}
-              className="relative overflow-hidden rounded-2xl border bg-card p-5 pl-7"
+              className="relative overflow-hidden rounded-xl border bg-card p-5 pl-7"
             >
               <span
                 aria-hidden
-                className={`absolute inset-y-0 left-0 w-2 bg-linear-to-b ${disciplineTone(r.discipline).gradient}`}
+                className={`absolute inset-y-0 left-0 w-2 ${disciplineTone(r.discipline).solid}`}
               />
               <p className={`text-sm font-bold ${disciplineTone(r.discipline).text}`}>
                 {disciplineLabel[r.discipline]}

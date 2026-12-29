@@ -1,55 +1,33 @@
 import type { Discipline } from "./badminton";
 
-type Tone = { solid: string; gradient: string; text: string };
+/** `solid`: mảng màu đặc kèm màu chữ đọc được trên nó. `text`: chữ màu trên nền sáng. */
+type Tone = { solid: string; text: string };
 
-const gold: Tone = {
-  solid: "bg-brand-yellow text-brand-ink",
-  gradient: "from-amber-300 to-yellow-500",
-  text: "text-amber-700",
-};
-const rose: Tone = {
-  solid: "bg-rose-600 text-white",
-  gradient: "from-rose-500 to-red-600",
-  text: "text-rose-700",
-};
-const orange: Tone = {
-  solid: "bg-orange-700 text-white",
-  gradient: "from-orange-400 to-orange-600",
-  text: "text-orange-700",
-};
-const violet: Tone = {
-  solid: "bg-violet-600 text-white",
-  gradient: "from-violet-500 to-purple-700",
-  text: "text-violet-700",
-};
-const blue: Tone = {
-  solid: "bg-blue-600 text-white",
-  gradient: "from-sky-400 to-blue-600",
-  text: "text-blue-700",
-};
-const teal: Tone = {
-  solid: "bg-teal-700 text-white",
-  gradient: "from-emerald-400 to-teal-600",
-  text: "text-teal-700",
-};
+const yellow: Tone = { solid: "bg-brand-yellow text-brand-ink", text: "text-ochre" };
+const tomato: Tone = { solid: "bg-tomato text-white", text: "text-tomato" };
+const plum: Tone = { solid: "bg-plum text-white", text: "text-plum" };
+const sea: Tone = { solid: "bg-sea text-white", text: "text-sea" };
+const court: Tone = { solid: "bg-brand text-white", text: "text-brand" };
+const sage: Tone = { solid: "bg-sage text-white", text: "text-sage" };
+const ochre: Tone = { solid: "bg-ochre text-white", text: "text-ochre" };
 
-/** Mỗi cấp giải một màu, dùng thống nhất trên toàn trang. */
+/** Cấp giải càng cao màu càng nổi. */
 const levels: Record<string, Tone> = {
-  "World Tour Finals": gold,
-  "Super 1000": rose,
-  "Super 750": orange,
-  "Super 500": violet,
-  "Super 300": blue,
-  "Super 100": teal,
+  "World Tour Finals": yellow,
+  "Super 1000": tomato,
+  "Super 750": plum,
+  "Super 500": sea,
+  "Super 300": court,
+  "Super 100": sage,
 };
 
 const disciplines: Record<Discipline, Tone> = {
-  MS: blue,
-  WS: rose,
-  MD: teal,
-  WD: violet,
-  XD: orange,
+  MS: sea,
+  WS: tomato,
+  MD: court,
+  WD: plum,
+  XD: ochre,
 };
 
-export const levelTone = (level: string) => levels[level] ?? teal;
-export const disciplineTone = (d: Discipline | undefined) => (d ? disciplines[d] : teal);
+export const levelTone = (level: string) => levels[level] ?? sage;
+export const disciplineTone = (d: Discipline | undefined) => (d ? disciplines[d] : sage);

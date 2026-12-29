@@ -19,8 +19,8 @@ export function PlayerPhoto({
       <span
         aria-hidden
         className={cn(
-          "flex items-center justify-center bg-linear-to-br text-4xl font-extrabold text-white",
-          disciplineTone(main).gradient,
+          "flex items-center justify-center court-inset text-4xl font-extrabold",
+          disciplineTone(main).solid,
           className,
         )}
       >

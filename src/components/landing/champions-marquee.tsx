@@ -15,7 +15,7 @@ export function ChampionsMarquee({ tournaments }: { tournaments: Tournament[] })
   return (
     <section
       aria-label="Nhà vô địch gần đây"
-      className="marquee overflow-hidden bg-brand-yellow py-3 text-brand-ink motion-reduce:overflow-x-auto"
+      className="marquee overflow-hidden bg-brand-ink py-3 text-white motion-reduce:overflow-x-auto"
       style={{ "--marquee-duration": `${items.length * 5}s` } as React.CSSProperties}
     >
       <div className="marquee-track flex">
@@ -28,7 +28,7 @@ export function ChampionsMarquee({ tournaments }: { tournaments: Tournament[] })
                   tabIndex={copy ? -1 : undefined}
                   className="flex items-center gap-2 whitespace-nowrap text-sm hover:underline"
                 >
-                  <Trophy aria-hidden className="size-4" />
+                  <Trophy aria-hidden className="size-4 text-brand-yellow" />
                   <strong>{item.names}</strong> {item.event}
                 </Link>
               </li>

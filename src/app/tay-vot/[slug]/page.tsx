@@ -48,7 +48,7 @@ function Ranks({ list }: { list: Ranking[] }) {
   return list.map((r) => (
     <span key={`${r.discipline}-${r.date}`} className="block">
       Hạng {r.rank}
-      <span className="block text-sm font-normal text-white/75">
+      <span className="block text-sm font-normal">
         {r.discipline && `${disciplineLabel[r.discipline]} · `}
         {formatDate(r.date)}
       </span>
@@ -81,23 +81,22 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
   return (
     <PageShell>
       <div
-        className={`relative grid gap-8 overflow-hidden rounded-3xl bg-linear-to-br p-5 md:grid-cols-[260px_1fr] md:p-8 ${tone.gradient}`}
+        className={`court-inset grid gap-8 rounded-2xl p-6 md:grid-cols-[260px_1fr] md:p-9 ${tone.solid}`}
       >
-        <div aria-hidden className="absolute inset-0 bg-brand-ink/60" />
-        <figure className="relative">
+        <figure>
           <PlayerTransition slug={p.slug}>
             <PlayerPhoto
               player={p}
               priority
               className={
                 p.image
-                  ? "aspect-[4/5] w-full max-w-xs rounded-2xl shadow-2xl"
-                  : "size-28 rounded-2xl shadow-2xl md:aspect-square md:size-auto md:w-full"
+                  ? "aspect-[4/5] w-full max-w-xs rounded-2xl"
+                  : "size-28 rounded-2xl [--court-gap:0px] md:aspect-square md:size-auto md:w-full"
               }
             />
           </PlayerTransition>
           {p.image && (
-            <figcaption className="mt-2 text-xs text-white/80">
+            <figcaption className="mt-2 text-xs">
               Ảnh:{" "}
               <a
                 href={p.image.source}
@@ -110,23 +109,23 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
             </figcaption>
           )}
         </figure>
-        <div className="relative text-white">
+        <div>
           <div className="flex flex-wrap gap-2">
             {disciplinesOf(p).map((d) => (
               <span
                 key={d}
-                className={`rounded-full px-3 py-1 text-xs font-bold ${disciplineTone(d).solid}`}
+                className="rounded-md bg-white px-2.5 py-1 text-xs font-bold text-brand-ink"
               >
                 {disciplineLabel[d]}
               </span>
             ))}
           </div>
           <h1 className="mt-3 text-4xl font-extrabold tracking-tight md:text-6xl">{p.name}</h1>
-          <p className="mt-3 text-lg text-white/85">{intro(p)}</p>
-          <dl className="mt-6 grid gap-5 rounded-2xl bg-white/12 p-5 sm:grid-cols-2 lg:grid-cols-3">
+          <p className="mt-3 text-lg">{intro(p)}</p>
+          <dl className="mt-6 grid gap-5 border-t border-current pt-5 sm:grid-cols-2 lg:grid-cols-3">
             {facts.map(([label, value]) => (
               <div key={label}>
-                <dt className="text-sm text-white/75">{label}</dt>
+                <dt className="text-sm">{label}</dt>
                 <dd className="text-xl font-extrabold">{value}</dd>
               </div>
             ))}
@@ -138,7 +137,7 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
         Chung kết BWF World Tour từ mùa {tournaments[0].season}
       </h2>
       {finals.length ? (
-        <ul className="divide-y rounded-2xl border bg-card">
+        <ul className="divide-y rounded-xl border bg-card">
           {finals.map(({ tournament: t, result: r, won }) => (
             <li key={`${t.slug}-${r.discipline}`} className="p-5">
               <div className="flex flex-wrap items-center gap-2">

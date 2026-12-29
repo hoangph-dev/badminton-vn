@@ -76,7 +76,7 @@ function Chips({
           variant={o.value === value ? "default" : "outline"}
           aria-pressed={o.value === value}
           onClick={() => onChange(o.value)}
-          className="rounded-full px-4"
+          className="px-4"
         >
           {o.label}
         </Button>
@@ -104,7 +104,7 @@ function Select({
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="mt-1 block h-10 w-full rounded-xl border bg-background px-3 font-normal"
+        className="mt-1 block h-10 w-full rounded-lg border border-input bg-card px-3 font-normal"
       >
         {all !== null && <option value="">{all}</option>}
         {options.map((o) => (
@@ -121,7 +121,7 @@ export function PlayerGrid({ players }: { players: PlayerSummary[] }) {
   return (
     <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
       {players.map((p, i) => (
-        <div key={p.slug} className="card-in" style={{ animationDelay: `${Math.min(i, 12) * 35}ms` }}>
+        <div key={p.slug} className="card-in h-full" style={{ animationDelay: `${Math.min(i, 12) * 35}ms` }}>
           <PlayerCard player={p} />
         </div>
       ))}
@@ -179,7 +179,7 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
 
   return (
     <>
-      <div className="space-y-4 rounded-3xl border bg-card p-4 shadow-sm md:p-6">
+      <div className="space-y-4 rounded-2xl border bg-card p-4 md:p-6">
         <div className="relative">
           <Search
             aria-hidden
@@ -194,7 +194,7 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
               setQuery(e.target.value);
               set("tim", e.target.value.trim());
             }}
-            className="h-12 w-full rounded-full border bg-background pl-12 pr-4 text-base outline-none focus-visible:border-primary focus-visible:ring-3 focus-visible:ring-primary/25"
+            className="h-12 w-full rounded-lg border border-input bg-card pl-12 pr-4 text-base outline-none focus-visible:border-primary focus-visible:ring-3 focus-visible:ring-brand-yellow"
           />
         </div>
         <div className="flex flex-col gap-3 lg:flex-row lg:justify-between">
@@ -242,7 +242,7 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
           <Button
             variant="outline"
             size="lg"
-            className="rounded-full px-4"
+            className="px-4"
             onClick={() => {
               setQuery("");
               write(new URLSearchParams(sort === DEFAULT_SORT ? "" : { "sap-xep": sort }));
