@@ -223,12 +223,17 @@ export function parsePlayer(title, wikitext) {
   if (!box) return null;
   const name = title.replace(/\s*\([^)]*\)$/, "");
   const record = box.career_record?.replace(/,/g, "").match(/(\d+)\s*wins?\s+(\d+)\s*loss/);
+  const gender = wikitext.match(/\[\[Category:[^\]|]*\b(male|female) badminton players/i)?.[1];
   const image = plain(box.image ?? "").replace(/^(File|Image):/i, "");
   return {
     slug: slugify(name),
     name,
     page: title,
     country: plain(box.country ?? "") || null,
+    gender:
+      { male: "M", female: "F" }[gender?.toLowerCase()] ??
+      { women: "F", men: "M" }[box.event?.match(/\b(women|men)'s/i)?.[1].toLowerCase()] ??
+      null,
     birthDate: parseBirthDate(box.birth_date),
     birthPlace: plain(box.birth_place ?? "") || null,
     heightCm: parseHeight(box.height),

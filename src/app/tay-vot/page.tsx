@@ -1,37 +1,32 @@
-import { PlayerCard } from "@/components/badminton/player-card";
+import { Suspense } from "react";
+import { PlayerExplorer, PlayerGrid } from "@/components/badminton/player-explorer";
 import { SourceNote } from "@/components/badminton/source-note";
 import { PageShell } from "@/components/landing/page-shell";
-import { internationalPlayers, vietnamesePlayers } from "@/lib/data";
+import { todayInVietnam } from "@/lib/badminton";
+import { players, summarize } from "@/lib/data";
 import { pageMetadata } from "@/lib/metadata";
 
 export const revalidate = 3600;
 
 export const metadata = pageMetadata(
   "Hồ sơ tay vợt cầu lông Việt Nam và thế giới",
-  "Thứ hạng, thành tích và các trận chung kết gần đây của tay vợt cầu lông Việt Nam và những ngôi sao thế giới.",
+  "Tìm và lọc tay vợt cầu lông theo quốc gia, giới tính, nội dung, thứ hạng. Xem thành tích và các trận chung kết gần đây.",
   "/tay-vot",
 );
 
 export default function PlayersPage() {
+  const today = todayInVietnam();
+  const list = players.map((p) => summarize(p, today));
   return (
     <PageShell>
-      <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Tay vợt cầu lông</h1>
-      <p className="mt-3 text-muted-foreground">
-        Ngày trong ngoặc là thời điểm thứ hạng được ghi nhận.
+      <h1 className="text-4xl font-extrabold tracking-tight md:text-5xl">Tay vợt cầu lông</h1>
+      <p className="mb-8 mt-3 text-muted-foreground">
+        Hạng là hạng thế giới hiện tại, cúp là số danh hiệu BWF World Tour từ mùa 2025.
       </p>
-      {[
-        { title: "Việt Nam", list: vietnamesePlayers },
-        { title: "Quốc tế", list: internationalPlayers },
-      ].map(({ title, list }) => (
-        <section key={title} className="mt-10">
-          <h2 className="mb-4 text-2xl font-bold">{title}</h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {list.map((p) => (
-              <PlayerCard key={p.slug} player={p} />
-            ))}
-          </div>
-        </section>
-      ))}
+      {/* HTML tĩnh có sẵn toàn bộ danh sách; bộ lọc đọc URL nên chỉ chạy ở trình duyệt. */}
+      <Suspense fallback={<PlayerGrid players={list} />}>
+        <PlayerExplorer players={list} />
+      </Suspense>
       <SourceNote />
     </PageShell>
   );

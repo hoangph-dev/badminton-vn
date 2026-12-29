@@ -81,11 +81,20 @@ test("hồ sơ tay vợt", () => {
     `{{Infobox badminton player\n| country = China\n| birth_date = {{birth date and age|df=y|2003|4|3}}\n| height = {{height|m=1.72}}\n| handedness = Right\n| event = Women's doubles\n| career_record = 1,186 wins, 103 losses\n| retired =\n}}`,
   );
   assert.equal(player.name, "Tan Ning");
+  assert.equal(player.gender, "F");
   assert.equal(player.birthDate, "2003-04-03");
   assert.equal(player.heightCm, 172);
   assert.equal(player.wins, 1186);
   assert.equal(player.retired, false);
   assert.equal(parsePlayer("Paris", "Thành phố"), null);
+});
+
+test("giới tính lấy từ phân loại khi nội dung chỉ ghi đôi nam nữ", () => {
+  const box = "{{Infobox badminton player\n| country = China\n| event = Mixed doubles\n}}";
+  const gender = (extra) => parsePlayer("X", box + extra).gender;
+  assert.equal(gender("[[Category:Chinese male badminton players]]"), "M");
+  assert.equal(gender("[[Category:Chinese female badminton players]]"), "F");
+  assert.equal(gender(""), null);
 });
 
 test("làm sạch chữ và đường dẫn", () => {

@@ -8,7 +8,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t pb-24 sm:pb-0">
       <div className="mx-auto max-w-6xl px-4 py-14">
-        <Reveal direction="scale" className="rounded-3xl bg-brand px-6 py-10 text-center text-white md:py-14">
+        <Reveal direction="scale" className="rounded-3xl bg-linear-to-br from-brand via-teal-700 to-blue-800 px-6 py-10 text-center text-white md:py-14">
           <h2 className="text-3xl font-extrabold tracking-tight text-balance md:text-4xl">
             Follow để không bỏ lỡ trận nào
           </h2>

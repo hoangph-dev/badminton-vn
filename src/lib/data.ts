@@ -2,10 +2,14 @@ import metaJson from "@/data/generated/meta.json";
 import playersJson from "@/data/generated/players.json";
 import tournamentsJson from "@/data/generated/tournaments.json";
 import {
+  countryName,
   daysBetween,
+  disciplinesOf,
+  isCurrentRank,
   statusOf,
   type Player,
   type PlayerRef,
+  type PlayerSummary,
   type Result,
   type Tournament,
 } from "./badminton";
@@ -44,10 +48,6 @@ export const vietnamesePlayers = players
       bestRank(a) - bestRank(b),
   );
 
-export const internationalPlayers = players
-  .filter((p) => p.country !== "Vietnam")
-  .sort((a, b) => a.name.localeCompare(b.name));
-
 export type PlayerFinal = { tournament: Tournament; result: Result; won: boolean };
 
 export function finalsOf(player: Player): PlayerFinal[] {
@@ -60,3 +60,42 @@ export function finalsOf(player: Player): PlayerFinal[] {
     )
     .reverse();
 }
+
+export function summarize(p: Player, today: string): PlayerSummary {
+  const fresh = p.retired ? [] : p.current.filter((r) => isCurrentRank(r, today));
+  return {
+    slug: p.slug,
+    name: p.name,
+    country: countryName(p.country),
+    gender: p.gender,
+    disciplines: disciplinesOf(p),
+    handedness: p.handedness,
+    retired: p.retired,
+    birthDate: p.birthDate,
+    rank: fresh.sort((a, b) => a.rank - b.rank)[0] ?? null,
+    best: p.highest.length ? bestRank(p) : null,
+    titles: finalsOf(p).filter((f) => f.won).length,
+    image: p.image,
+  };
+}
+
+/** Những người vô địch nhiều nhất trong mùa gần nhất đã có kết quả. */
+export function titleLeaders(limit: number) {
+  const season = Math.max(...tournaments.filter((t) => t.results.length).map((t) => t.season));
+  const leaders = players
+    .map((player) => {
+      const finals = finalsOf(player).filter((f) => f.tournament.season === season);
+      return { player, finals: finals.length, titles: finals.filter((f) => f.won).length };
+    })
+    .filter((x) => x.titles > 0)
+    .sort((a, b) => b.titles - a.titles || b.finals - a.finals)
+    .slice(0, limit);
+  return { season, leaders };
+}
+
+export const totals = {
+  tournaments: tournaments.length,
+  finals: tournaments.reduce((n, t) => n + t.results.length, 0),
+  players: players.length,
+  countries: new Set(players.map((p) => countryName(p.country))).size,
+};

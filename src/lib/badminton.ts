@@ -43,6 +43,7 @@ export type Player = {
   page: string;
   links: string[];
   country: string;
+  gender: "M" | "F" | null;
   birthDate: string | null;
   birthPlace: string | null;
   heightCm: number | null;
@@ -116,6 +117,42 @@ export function eventName(event: string): string {
   const text = out.join(", ") || event;
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
+
+/** Các nội dung một tay vợt thi đấu, theo giới tính và mô tả của nguồn. */
+export function disciplinesOf(p: Pick<Player, "event" | "gender">): Discipline[] {
+  const out: Discipline[] = [];
+  if (/singles/i.test(p.event)) out.push(p.gender === "F" ? "WS" : "MS");
+  if (/doubles/i.test(p.event.replace(/^mixed doubles$/i, "")))
+    out.push(p.gender === "F" ? "WD" : "MD");
+  if (/mixed/i.test(p.event)) out.push("XD");
+  return out;
+}
+
+/** Bỏ dấu để tìm "thuy linh" vẫn ra "Thùy Linh". */
+export const searchKey = (text: string) =>
+  text
+    .replace(/[đĐ]/g, "d")
+    .replace(/[øØ]/g, "o")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+/** Bản rút gọn của hồ sơ, đủ cho thẻ và bộ lọc phía trình duyệt. */
+export type PlayerSummary = {
+  slug: string;
+  name: string;
+  country: string;
+  gender: Player["gender"];
+  disciplines: Discipline[];
+  handedness: Player["handedness"];
+  retired: boolean;
+  birthDate: string | null;
+  /** Chỉ có khi thứ hạng đủ mới để gọi là hiện tại. */
+  rank: Ranking | null;
+  best: number | null;
+  titles: number;
+  image: PlayerImage | null;
+};
 
 /** Ngày hôm nay theo giờ Việt Nam, dạng YYYY-MM-DD. */
 export const todayInVietnam = () =>

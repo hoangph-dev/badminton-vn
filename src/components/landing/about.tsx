@@ -23,10 +23,11 @@ const points = [
 
 export function About() {
   return (
-    <section id="ve-kenh" className="scroll-mt-16 bg-brand-ink py-16 text-white md:py-24">
+    <section id="ve-kenh" className="scroll-mt-16 bg-linear-to-br from-brand to-teal-800 py-16 text-white md:py-24">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-2">
-        <div className="[&_p]:text-white/75 [&_p.text-primary]:text-brand-yellow">
+        <div>
           <SectionHeading
+            dark
             eyebrow="Về kênh"
             title="Một nơi để theo dõi cầu lông thế giới"
             description="badminton_vn là kênh TikTok của người mê cầu lông. Trang này giúp bạn biết sắp có giải nào và tay vợt mình thích đang đứng hạng mấy, còn highlight thì xem trên kênh."
@@ -42,7 +43,7 @@ export function About() {
         </div>
         <Stagger as="ul" className="space-y-4" stagger={0.12}>
           {points.map(({ icon: Icon, title, text }) => (
-            <StaggerItem as="li" key={title} className="flex gap-4 rounded-2xl bg-white/5 p-5">
+            <StaggerItem as="li" key={title} className="flex gap-4 rounded-2xl bg-white/10 p-5 transition-colors hover:bg-white/15">
               <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-brand-yellow text-brand-ink">
                 <Icon className="size-5" />
               </span>

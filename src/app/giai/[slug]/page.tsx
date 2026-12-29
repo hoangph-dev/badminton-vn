@@ -3,6 +3,8 @@ import { PlayerNames } from "@/components/badminton/player-names";
 import { SourceNote } from "@/components/badminton/source-note";
 import { StatusBadge } from "@/components/badminton/status-badge";
 import { PageShell } from "@/components/landing/page-shell";
+import { CountUp } from "@/components/motion/count-up";
+import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { site } from "@/data/site";
 import {
   daysBetween,
@@ -14,6 +16,7 @@ import {
   todayInVietnam,
 } from "@/lib/badminton";
 import { getTournament, tournaments } from "@/lib/data";
+import { disciplineTone, levelTone } from "@/lib/colors";
 import { pageMetadata } from "@/lib/metadata";
 
 export const revalidate = 3600;
@@ -64,16 +67,31 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <StatusBadge status={status} />
-      <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">
-        {t.name} {t.season}
-      </h1>
-      {status === "upcoming" && (
-        <p className="mt-3 text-lg font-semibold text-primary">
-          Còn {daysBetween(today, t.start)} ngày nữa
-        </p>
-      )}
-      <dl className="mt-8 grid gap-4 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={`relative overflow-hidden rounded-3xl bg-linear-to-br ${levelTone(t.level).gradient}`}>
+        <div aria-hidden className="absolute inset-0 bg-brand-ink/55" />
+        <div className="relative p-6 text-white md:p-10">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className={`rounded-full px-3 py-1 text-xs font-bold ${levelTone(t.level).solid}`}>
+              {t.level}
+            </span>
+            <StatusBadge status={status} />
+          </div>
+          <h1 className="mt-4 text-4xl font-extrabold tracking-tight md:text-6xl">
+            {t.name} {t.season}
+          </h1>
+          {status === "upcoming" && (
+            <p className="mt-4 text-lg font-semibold">
+              Còn{" "}
+              <CountUp
+                value={daysBetween(today, t.start)}
+                className="text-5xl font-extrabold text-brand-yellow"
+              />{" "}
+              ngày nữa
+            </p>
+          )}
+        </div>
+      </div>
+      <dl className="mt-6 grid gap-4 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-3">
         {facts.map(([label, value]) => (
           <div key={label}>
             <dt className="text-sm text-muted-foreground">{label}</dt>
@@ -84,10 +102,20 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
 
       <h2 className="mb-4 mt-10 text-2xl font-bold">Kết quả chung kết</h2>
       {t.results.length ? (
-        <ul className="grid gap-4 md:grid-cols-2">
+        <Stagger as="ul" className="grid gap-4 md:grid-cols-2">
           {t.results.map((r) => (
-            <li key={r.discipline} className="rounded-2xl border bg-card p-5">
-              <p className="text-sm font-semibold text-primary">{disciplineLabel[r.discipline]}</p>
+            <StaggerItem
+              as="li"
+              key={r.discipline}
+              className="relative overflow-hidden rounded-2xl border bg-card p-5 pl-7"
+            >
+              <span
+                aria-hidden
+                className={`absolute inset-y-0 left-0 w-2 bg-linear-to-b ${disciplineTone(r.discipline).gradient}`}
+              />
+              <p className={`text-sm font-bold ${disciplineTone(r.discipline).text}`}>
+                {disciplineLabel[r.discipline]}
+              </p>
               <p className="mt-2 font-bold">
                 <span className="sr-only">Vô địch: </span>
                 <span aria-hidden>🏆 </span>
@@ -97,9 +125,9 @@ export default async function TournamentPage({ params }: PageProps<"/giai/[slug]
                 Á quân: <PlayerNames players={r.runnersUp} />
               </p>
               {r.score && <p className="mt-2 text-sm">Tỷ số: {r.score}</p>}
-            </li>
+            </StaggerItem>
           ))}
-        </ul>
+        </Stagger>
       ) : (
         <p className="text-muted-foreground">
           {status === "cancelled"

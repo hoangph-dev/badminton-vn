@@ -64,7 +64,7 @@ export function Stagger({
   stagger?: number;
   delayChildren?: number;
   immediate?: boolean;
-  as?: "div" | "ul" | "dl";
+  as?: "div" | "ul" | "ol" | "dl";
 }) {
   const Comp = m[as];
   return (

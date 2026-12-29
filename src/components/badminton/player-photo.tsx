@@ -1,5 +1,6 @@
 import Image from "next/image";
-import type { Player } from "@/lib/badminton";
+import { disciplinesOf, type Player, type PlayerSummary } from "@/lib/badminton";
+import { disciplineTone } from "@/lib/colors";
 import { cn } from "@/lib/utils";
 
 /** Ảnh tay vợt; không có ảnh được phép dùng thì hiện chữ cái đầu của tên. */
@@ -8,16 +9,18 @@ export function PlayerPhoto({
   className,
   priority = false,
 }: {
-  player: Player;
+  player: Player | PlayerSummary;
   className?: string;
   priority?: boolean;
 }) {
-  if (!player.image)
+  if (!player.image) {
+    const [main] = "disciplines" in player ? player.disciplines : disciplinesOf(player);
     return (
       <span
         aria-hidden
         className={cn(
-          "flex items-center justify-center bg-secondary text-2xl font-extrabold text-secondary-foreground",
+          "flex items-center justify-center bg-linear-to-br text-4xl font-extrabold text-white",
+          disciplineTone(main).gradient,
           className,
         )}
       >
@@ -29,6 +32,7 @@ export function PlayerPhoto({
           .toUpperCase()}
       </span>
     );
+  }
   return (
     <Image
       src={player.image.url}

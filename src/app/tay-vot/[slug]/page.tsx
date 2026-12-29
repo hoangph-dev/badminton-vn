@@ -2,12 +2,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PlayerNames } from "@/components/badminton/player-names";
 import { PlayerPhoto } from "@/components/badminton/player-photo";
+import { PlayerTransition } from "@/components/badminton/player-transition";
 import { SourceNote } from "@/components/badminton/source-note";
 import { PageShell } from "@/components/landing/page-shell";
 import { Badge } from "@/components/ui/badge";
 import {
   countryName,
   disciplineLabel,
+  disciplinesOf,
   eventName,
   formatDate,
   isCurrentRank,
@@ -17,6 +19,7 @@ import {
   type Ranking,
 } from "@/lib/badminton";
 import { finalsOf, getPlayer, players, tournaments } from "@/lib/data";
+import { disciplineTone } from "@/lib/colors";
 import { pageMetadata } from "@/lib/metadata";
 
 export const revalidate = 3600;
@@ -45,7 +48,7 @@ function Ranks({ list }: { list: Ranking[] }) {
   return list.map((r) => (
     <span key={`${r.discipline}-${r.date}`} className="block">
       Hạng {r.rank}
-      <span className="block text-sm font-normal text-muted-foreground">
+      <span className="block text-sm font-normal text-white/75">
         {r.discipline && `${disciplineLabel[r.discipline]} · `}
         {formatDate(r.date)}
       </span>
@@ -59,6 +62,7 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
   if (!p) notFound();
 
   const today = todayInVietnam();
+  const tone = disciplineTone(disciplinesOf(p)[0]);
   const finals = finalsOf(p);
   const rankIsCurrent = p.current.some((r) => isCurrentRank(r, today));
   const facts: [string, React.ReactNode][] = [];
@@ -76,19 +80,24 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
 
   return (
     <PageShell>
-      <div className="grid gap-8 md:grid-cols-[260px_1fr]">
-        <figure>
-          <PlayerPhoto
-            player={p}
-            priority
-            className={
-              p.image
-                ? "aspect-[4/5] w-full max-w-xs rounded-2xl"
-                : "size-24 rounded-2xl md:aspect-square md:size-auto md:w-full"
-            }
-          />
+      <div
+        className={`relative grid gap-8 overflow-hidden rounded-3xl bg-linear-to-br p-5 md:grid-cols-[260px_1fr] md:p-8 ${tone.gradient}`}
+      >
+        <div aria-hidden className="absolute inset-0 bg-brand-ink/60" />
+        <figure className="relative">
+          <PlayerTransition slug={p.slug}>
+            <PlayerPhoto
+              player={p}
+              priority
+              className={
+                p.image
+                  ? "aspect-[4/5] w-full max-w-xs rounded-2xl shadow-2xl"
+                  : "size-28 rounded-2xl shadow-2xl md:aspect-square md:size-auto md:w-full"
+              }
+            />
+          </PlayerTransition>
           {p.image && (
-            <figcaption className="mt-2 text-xs text-muted-foreground">
+            <figcaption className="mt-2 text-xs text-white/80">
               Ảnh:{" "}
               <a
                 href={p.image.source}
@@ -101,14 +110,24 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
             </figcaption>
           )}
         </figure>
-        <div>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">{p.name}</h1>
-          <p className="mt-3 text-lg text-muted-foreground">{intro(p)}</p>
-          <dl className="mt-6 grid gap-5 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="relative text-white">
+          <div className="flex flex-wrap gap-2">
+            {disciplinesOf(p).map((d) => (
+              <span
+                key={d}
+                className={`rounded-full px-3 py-1 text-xs font-bold ${disciplineTone(d).solid}`}
+              >
+                {disciplineLabel[d]}
+              </span>
+            ))}
+          </div>
+          <h1 className="mt-3 text-4xl font-extrabold tracking-tight md:text-6xl">{p.name}</h1>
+          <p className="mt-3 text-lg text-white/85">{intro(p)}</p>
+          <dl className="mt-6 grid gap-5 rounded-2xl bg-white/12 p-5 sm:grid-cols-2 lg:grid-cols-3">
             {facts.map(([label, value]) => (
               <div key={label}>
-                <dt className="text-sm text-muted-foreground">{label}</dt>
-                <dd className="font-bold">{value}</dd>
+                <dt className="text-sm text-white/75">{label}</dt>
+                <dd className="text-xl font-extrabold">{value}</dd>
               </div>
             ))}
           </dl>
@@ -123,7 +142,7 @@ export default async function PlayerPage({ params }: PageProps<"/tay-vot/[slug]"
           {finals.map(({ tournament: t, result: r, won }) => (
             <li key={`${t.slug}-${r.discipline}`} className="p-5">
               <div className="flex flex-wrap items-center gap-2">
-                <Badge variant={won ? "default" : "outline"}>{won ? "Vô địch" : "Á quân"}</Badge>
+                <Badge className={won ? "bg-brand-yellow text-brand-ink" : undefined} variant={won ? "default" : "outline"}>{won ? "Vô địch" : "Á quân"}</Badge>
                 <Link href={`/giai/${t.slug}`} className="font-bold hover:text-primary hover:underline">
                   {t.name} {t.season}
                 </Link>

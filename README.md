@@ -32,8 +32,9 @@ Thông tin kênh (tên, link TikTok, tên miền) nằm ở `src/data/site.ts`.
 ## Cấu trúc
 
 - `src/app/` – trang chủ, `/lich-dau`, `/giai/[slug]`, `/tay-vot`, `/tay-vot/[slug]`, sitemap
-- `src/components/badminton/` – thẻ giải, thẻ tay vợt, bộ lọc lịch, ghi nguồn
+- `src/components/badminton/` – thẻ giải, thẻ tay vợt, bộ lọc lịch và tay vợt, ghi nguồn
 - `src/components/landing/` – hero, giới thiệu, FAQ, header, footer
 - `src/components/motion/` – animation dùng chung, tự tắt khi người dùng bật *reduce motion*
 - `src/lib/` – kiểu dữ liệu, định dạng tiếng Việt, truy vấn dữ liệu
+- `src/lib/colors.ts` – màu của từng cấp giải và nội dung thi đấu
 - `scripts/` – lấy và kiểm tra dữ liệu Wikipedia
