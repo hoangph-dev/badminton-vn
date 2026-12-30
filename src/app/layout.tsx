@@ -20,6 +20,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.tagline} | ${site.name}`, template: `%s | ${site.name}` },
   description: site.description,
+  // Google Search Console: gỡ thẻ này thì web mất trạng thái đã xác minh.
+  verification: { google: "asWxhonGkQghvwkPD6fGjCuI3ULBjz7X87sQ_-jaz3E" },
   openGraph: {
     title: site.name,
     description: site.description,
