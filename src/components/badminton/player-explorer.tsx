@@ -2,7 +2,7 @@
 
 import { RotateCcw, Search } from "lucide-react";
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   disciplineLabel,
@@ -137,6 +137,9 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
   // Ô tìm kiếm giữ state riêng để bộ gõ tiếng Việt không bị gián đoạn.
   const [query, setQuery] = useState(params.get("tim") ?? "");
 
+  const searchTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(searchTimer.current), []);
+
   const get = (key: string) => params.get(key) ?? "";
   const write = (next: URLSearchParams) => {
     const text = next.toString();
@@ -192,7 +195,10 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
-              set("tim", e.target.value.trim());
+              // Chờ gõ xong mới đổi URL, để mỗi phím không bị tính là một lượt xem trang.
+              const text = e.target.value.trim();
+              clearTimeout(searchTimer.current);
+              searchTimer.current = setTimeout(() => set("tim", text), 600);
             }}
             className="h-12 w-full rounded-lg border border-input bg-card pl-12 pr-4 text-base outline-none focus-visible:border-primary focus-visible:ring-3 focus-visible:ring-brand-yellow"
           />
@@ -244,6 +250,7 @@ export function PlayerExplorer({ players }: { players: PlayerSummary[] }) {
             size="lg"
             className="px-4"
             onClick={() => {
+              clearTimeout(searchTimer.current);
               setQuery("");
               write(new URLSearchParams(sort === DEFAULT_SORT ? "" : { "sap-xep": sort }));
             }}

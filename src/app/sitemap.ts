@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/lich-dau",
     "/tay-vot",
+    "/quyen-rieng-tu",
     ...tournaments.map((t) => `/giai/${t.slug}`),
     ...players.map((p) => `/tay-vot/${p.slug}`),
   ].map((path) => ({ url: `${site.url}${path}` }));

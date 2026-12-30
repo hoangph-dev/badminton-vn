@@ -1,9 +1,14 @@
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
+import { Analytics } from "@/components/analytics";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { ScrollProgress } from "@/components/motion/scroll-progress";
 import { site } from "@/data/site";
 import "./globals.css";
+
+// Chỉ đo trên web thật, không tính lượt mở ở máy phát triển hay bản xem trước.
+const isProduction = process.env.VERCEL_ENV === "production";
 
 const beVietnam = Be_Vietnam_Pro({
   variable: "--font-be-vietnam",
@@ -34,6 +39,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <ScrollProgress />
           {children}
         </MotionProvider>
+        {isProduction && (
+          <>
+            <Analytics />
+            <SpeedInsights />
+          </>
+        )}
       </body>
     </html>
   );

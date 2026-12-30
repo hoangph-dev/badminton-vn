@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/motion/reveal";
@@ -43,7 +44,10 @@ export function SiteFooter() {
         </div>
         <p className="mt-10 border-t pt-6 text-xs text-muted-foreground">
           Trang không liên kết với BWF. Dữ liệu từ Wikipedia theo giấy phép CC BY-SA 4.0. ©{" "}
-          {new Date().getFullYear()} {site.name}.
+          {new Date().getFullYear()} {site.name}.{" "}
+          <Link href="/quyen-rieng-tu" className="underline hover:text-foreground">
+            Quyền riêng tư
+          </Link>
         </p>
       </div>
     </footer>
