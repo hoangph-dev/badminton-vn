@@ -28,6 +28,10 @@ export default function PrivacyPage() {
             hóa đã được tắt.
           </li>
           <li>
+            <strong>Vercel Web Analytics:</strong> trang bạn xem (gồm địa chỉ trang), nguồn truy cập,
+            loại thiết bị, trình duyệt và quốc gia. Công cụ này không dùng cookie.
+          </li>
+          <li>
             <strong>Vercel Speed Insights:</strong> tốc độ tải trang, loại thiết bị và quốc gia.
           </li>
         </ul>
